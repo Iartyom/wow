@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-26T19:40:48.985Z",
+ "fetched": "2026-11-29T02:10:59.504Z",
  "source": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/dark-bober",
  "character": {
   "avatar": {
@@ -252,8 +252,8 @@
      }
     },
     "durability": {
-     "value": 52,
-     "display_string": "Durability 52 / 70"
+     "value": 15,
+     "display_string": "Durability 15 / 70"
     }
    },
    "foot": {
@@ -381,8 +381,8 @@
      }
     },
     "durability": {
-     "value": 26,
-     "display_string": "Durability 26 / 30"
+     "value": 5,
+     "display_string": "Durability 5 / 30"
     }
    },
    "hand": {
@@ -499,8 +499,8 @@
      }
     },
     "durability": {
-     "value": 17,
-     "display_string": "Durability 17 / 20"
+     "value": 7,
+     "display_string": "Durability 7 / 20"
     }
    },
    "head": {
@@ -616,8 +616,8 @@
      }
     },
     "durability": {
-     "value": 35,
-     "display_string": "Durability 35 / 45"
+     "value": 6,
+     "display_string": "Durability 6 / 45"
     }
    },
    "leftFinger": {
@@ -826,8 +826,8 @@
      }
     },
     "durability": {
-     "value": 47,
-     "display_string": "Durability 47 / 50"
+     "value": 17,
+     "display_string": "Durability 17 / 50"
     }
    },
    "neck": {
@@ -916,6 +916,152 @@
       "gold": "0",
       "silver": "5",
       "copper": "65"
+     }
+    },
+    "is_subclass_hidden": true
+   },
+   "offhand": {
+    "id": 273052,
+    "item": {
+     "key": {
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/273052?namespace=static-forever-eu"
+     },
+     "id": 273052
+    },
+    "slot": {
+     "type": "OFF_HAND",
+     "name": "Off Hand"
+    },
+    "quantity": 1,
+    "context": 1,
+    "quality": {
+     "type": "RARE",
+     "name": "Rare"
+    },
+    "name": "Ponderous Orb",
+    "media": {
+     "key": {
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/273052?namespace=static-forever-eu"
+     },
+     "id": 273052,
+     "content": {
+      "_links": {
+       "self": {
+        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/273052?namespace=static-forever-eu"
+       }
+      },
+      "assets": [
+       {
+        "key": "icon",
+        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/134336.jpg"
+       }
+      ]
+     }
+    },
+    "item_class": {
+     "key": {
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item-class/4?namespace=static-forever-eu"
+     },
+     "name": "Armor",
+     "id": 4
+    },
+    "item_subclass": {
+     "key": {
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item-class/4/item-subclass/0?namespace=static-forever-eu"
+     },
+     "name": "Miscellaneous",
+     "id": 0
+    },
+    "inventory_type": {
+     "type": "HOLDABLE",
+     "name": "Held In Off-hand"
+    },
+    "binding": {
+     "type": "ON_ACQUIRE",
+     "name": "Binds when picked up"
+    },
+    "stats": [
+     {
+      "type": {
+       "type": "INTELLECT",
+       "name": "Intellect"
+      },
+      "value": 2,
+      "display": {
+       "display_string": "+2 Intellect",
+       "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 1
+       }
+      }
+     },
+     {
+      "type": {
+       "type": "SPELL_DAMAGE_DONE",
+       "name": "Spell Damage"
+      },
+      "value": 4,
+      "display": {
+       "display_string": "+4 Spell Damage",
+       "color": {
+        "r": 0,
+        "g": 255,
+        "b": 0,
+        "a": 1
+       }
+      },
+      "is_equip_bonus": true
+     },
+     {
+      "type": {
+       "type": "SPELL_HEALING_DONE",
+       "name": "Spell Healing"
+      },
+      "value": 11,
+      "display": {
+       "display_string": "+11 Spell Healing",
+       "color": {
+        "r": 0,
+        "g": 255,
+        "b": 0,
+        "a": 1
+       }
+      },
+      "is_equip_bonus": true
+     },
+     {
+      "type": {
+       "type": "SPIRIT",
+       "name": "Spirit"
+      },
+      "value": 8,
+      "display": {
+       "display_string": "+8 Spirit",
+       "color": {
+        "r": 0,
+        "g": 255,
+        "b": 0,
+        "a": 1
+       }
+      },
+      "is_equip_bonus": true
+     }
+    ],
+    "sell_price": {
+     "value": 3558,
+     "display_strings": {
+      "header": "Sell Price:",
+      "gold": "0",
+      "silver": "35",
+      "copper": "58"
+     }
+    },
+    "requirements": {
+     "level": {
+      "value": 30,
+      "display_string": "Requires Level 30"
      }
     },
     "is_subclass_hidden": true
@@ -1044,8 +1190,8 @@
      }
     },
     "durability": {
-     "value": 49,
-     "display_string": "Durability 49 / 50"
+     "value": 26,
+     "display_string": "Durability 26 / 50"
     }
    },
    "rightFinger": {
@@ -1267,8 +1413,8 @@
      }
     },
     "durability": {
-     "value": 34,
-     "display_string": "Durability 34 / 40"
+     "value": 10,
+     "display_string": "Durability 10 / 40"
     }
    },
    "waist": {
@@ -1383,47 +1529,44 @@
      }
     },
     "durability": {
-     "value": 18,
-     "display_string": "Durability 18 / 20"
+     "value": 5,
+     "display_string": "Durability 5 / 20"
     }
    },
    "weapon": {
-    "id": 2077,
+    "id": 273053,
     "item": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/2077?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/273053?namespace=static-forever-eu"
      },
-     "id": 2077
+     "id": 273053
     },
     "slot": {
      "type": "MAIN_HAND",
      "name": "Main Hand"
     },
     "quantity": 1,
-    "context": 0,
-    "bonus_list": [
-     12907
-    ],
+    "context": 1,
     "quality": {
-     "type": "UNCOMMON",
-     "name": "Uncommon"
+     "type": "RARE",
+     "name": "Rare"
     },
-    "name": "Magician Staff of the Elder",
+    "name": "Tendonscraper Dagger",
     "media": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/2077?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/273053?namespace=static-forever-eu"
      },
-     "id": 2077,
+     "id": 273053,
      "content": {
       "_links": {
        "self": {
-        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/2077?namespace=static-forever-eu"
+        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/273053?namespace=static-forever-eu"
        }
       },
       "assets": [
        {
         "key": "icon",
-        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/135468.jpg"
+        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/133723.jpg"
        }
       ]
      }
@@ -1437,47 +1580,47 @@
     },
     "item_subclass": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item-class/2/item-subclass/10?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item-class/2/item-subclass/15?namespace=static-forever-eu"
      },
-     "name": "Staff",
-     "id": 10
+     "name": "Dagger",
+     "id": 15
     },
     "inventory_type": {
-     "type": "TWOHWEAPON",
-     "name": "Two-Hand"
+     "type": "WEAPONMAINHAND",
+     "name": "Main Hand"
     },
     "binding": {
-     "type": "ON_EQUIP",
-     "name": "Binds when equipped"
+     "type": "ON_ACQUIRE",
+     "name": "Binds when picked up"
     },
     "weapon": {
      "damage": {
-      "min_value": 35,
-      "max_value": 53,
-      "display_string": "35 - 53 Damage",
+      "min_value": 16,
+      "max_value": 30,
+      "display_string": "16 - 30 Damage",
       "damage_class": {
        "type": "PHYSICAL",
        "name": "Physical"
       }
      },
      "attack_speed": {
-      "value": 3000,
-      "display_string": "Speed 3.00"
+      "value": 1600,
+      "display_string": "Speed 1.60"
      },
      "dps": {
-      "value": 14.666665,
-      "display_string": "(14.7 damage per second)"
+      "value": 14.375,
+      "display_string": "(14.4 damage per second)"
      }
     },
     "stats": [
      {
       "type": {
-       "type": "INTELLECT",
-       "name": "Intellect"
+       "type": "STAMINA",
+       "name": "Stamina"
       },
-      "value": 8,
+      "value": 5,
       "display": {
-       "display_string": "+8 Intellect",
+       "display_string": "+5 Stamina",
        "color": {
         "r": 255,
         "g": 255,
@@ -1488,29 +1631,12 @@
      },
      {
       "type": {
-       "type": "SPELL_POWER",
-       "name": "Spell Power"
+       "type": "HEALTH_REGEN",
+       "name": "Health Per 5 Sec."
       },
-      "value": 22,
+      "value": 8,
       "display": {
-       "display_string": "+22 Spell Power",
-       "color": {
-        "r": 0,
-        "g": 255,
-        "b": 0,
-        "a": 1
-       }
-      },
-      "is_equip_bonus": true
-     },
-     {
-      "type": {
-       "type": "SPIRIT",
-       "name": "Spirit"
-      },
-      "value": 6,
-      "display": {
-       "display_string": "+6 Spirit",
+       "display_string": "+8 Health Per 5 Sec.",
        "color": {
         "r": 0,
         "g": 255,
@@ -1522,23 +1648,23 @@
      }
     ],
     "sell_price": {
-     "value": 5059,
+     "value": 7379,
      "display_strings": {
       "header": "Sell Price:",
       "gold": "0",
-      "silver": "50",
-      "copper": "59"
+      "silver": "73",
+      "copper": "79"
      }
     },
     "requirements": {
      "level": {
-      "value": 24,
-      "display_string": "Requires Level 24"
+      "value": 28,
+      "display_string": "Requires Level 28"
      }
     },
     "durability": {
-     "value": 85,
-     "display_string": "Durability 85 / 85"
+     "value": 43,
+     "display_string": "Durability 43 / 65"
     }
    },
    "wrist": {
@@ -1649,8 +1775,8 @@
      }
     },
     "durability": {
-     "value": 18,
-     "display_string": "Durability 18 / 20"
+     "value": 5,
+     "display_string": "Durability 5 / 20"
     }
    }
   },
@@ -1662,10 +1788,10 @@
   },
   "isRemix": false,
   "lastUpdatedTimestamp": {
-   "epoch": 1795717755000,
-   "iso8601": "2026-11-26T18:29:15Z"
+   "epoch": 1795903780000,
+   "iso8601": "2026-11-28T22:09:40Z"
   },
-  "level": 29,
+  "level": 30,
   "media": {
    "main-sd-raw": {
     "url": "https://render.worldofwarcraft.com/forever-eu/character/180/11422388-main-sd-raw.png"
@@ -1754,7 +1880,7 @@
   "pvp": {
    "honorableKills": {
     "tier": 100,
-    "value": 173
+    "value": 174
    },
    "rank": {
     "value": 0
@@ -1782,17 +1908,17 @@
     },
     "id": "affliction",
     "name": "Affliction",
-    "spentPoints": 13,
+    "spentPoints": 14,
     "talents": [
      {
       "cast": "Passive",
-      "description": "Increases the amount of Mana awarded by your Life Tap spell by 10%.",
+      "description": "Increases the amount of Mana awarded by your Life Tap spell by 20%.",
       "icon": {
        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/136126.jpg"
       },
       "id": 135452,
       "name": "Improved Life Tap",
-      "rank": 1
+      "rank": 2
      },
      {
       "cast": "Passive",
@@ -1858,778 +1984,6 @@
     ]
    }
   ],
-  "stats": {
-   "basic": {
-    "primary": [
-     {
-      "enum": "HEALTH",
-      "slug": "health",
-      "value": {
-       "type": "WHOLE",
-       "value": 851
-      }
-     },
-     {
-      "enum": "MANA",
-      "slug": "mana",
-      "value": {
-       "type": "WHOLE",
-       "value": 1597
-      }
-     },
-     {
-      "enum": "ITEMLEVEL",
-      "slug": "item-level",
-      "value": {
-       "type": "WHOLE"
-      }
-     },
-     {
-      "details": {
-       "base": {
-        "type": "PERCENTAGE",
-        "value": 0
-       },
-       "bonus": {
-        "type": "PERCENTAGE",
-        "value": 0
-       },
-       "effective": {
-        "type": "PERCENTAGE",
-        "value": 0
-       },
-       "rating": {
-        "type": "DECIMAL",
-        "value": 0
-       },
-       "type": "RATED"
-      },
-      "enum": "MOVEMENTSPEED",
-      "slug": "movement-speed",
-      "value": {
-       "type": "DECIMAL",
-       "value": 0
-      }
-     }
-    ],
-    "secondary": [
-     {
-      "enum": "DAMAGE",
-      "slug": "damage",
-      "value": {
-       "max": {
-        "type": "WHOLE",
-        "value": 58.357143
-       },
-       "min": {
-        "type": "WHOLE",
-        "value": 40.357143
-       },
-       "type": "RANGE"
-      }
-     },
-     {
-      "enum": "ATTACKPOWER",
-      "slug": "attack-power",
-      "value": {
-       "type": "WHOLE",
-       "value": 25
-      }
-     },
-     {
-      "enum": "ATTACKSPEED",
-      "slug": "attack-speed",
-      "value": {
-       "type": "DECIMAL",
-       "value": 2
-      }
-     }
-    ]
-   },
-   "groups": [
-    {
-     "name": "General",
-     "stats": [
-      {
-       "enum": "HEALTH",
-       "slug": "health",
-       "value": {
-        "type": "WHOLE",
-        "value": 851
-       }
-      },
-      {
-       "enum": "MANA",
-       "slug": "mana",
-       "value": {
-        "type": "WHOLE",
-        "value": 1597
-       }
-      },
-      {
-       "enum": "ITEMLEVEL",
-       "slug": "item-level",
-       "value": {
-        "type": "WHOLE"
-       }
-      },
-      {
-       "details": {
-        "base": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "bonus": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "effective": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "rating": {
-         "type": "DECIMAL",
-         "value": 0
-        },
-        "type": "RATED"
-       },
-       "enum": "MOVEMENTSPEED",
-       "slug": "movement-speed",
-       "value": {
-        "type": "DECIMAL",
-        "value": 0
-       }
-      }
-     ]
-    },
-    {
-     "name": "Attributes",
-     "stats": [
-      {
-       "details": {
-        "base": {
-         "type": "WHOLE",
-         "value": 29
-        },
-        "bonus": {
-         "type": "WHOLE",
-         "value": 0
-        },
-        "effective": {
-         "type": "WHOLE",
-         "value": 29
-        },
-        "rating": {
-         "type": "WHOLE",
-         "value": 29
-        },
-        "type": "ENHANCED"
-       },
-       "enum": "STRENGTH",
-       "slug": "strength",
-       "value": {
-        "type": "WHOLE",
-        "value": 29
-       }
-      },
-      {
-       "details": {
-        "base": {
-         "type": "WHOLE",
-         "value": 29
-        },
-        "bonus": {
-         "type": "WHOLE",
-         "value": 6
-        },
-        "effective": {
-         "type": "WHOLE",
-         "value": 35
-        },
-        "rating": {
-         "type": "WHOLE",
-         "value": 35
-        },
-        "type": "ENHANCED"
-       },
-       "enum": "AGILITY",
-       "slug": "agility",
-       "value": {
-        "type": "WHOLE",
-        "value": 35
-       }
-      },
-      {
-       "details": {
-        "base": {
-         "type": "WHOLE",
-         "value": 54
-        },
-        "bonus": {
-         "type": "WHOLE",
-         "value": 31
-        },
-        "effective": {
-         "type": "WHOLE",
-         "value": 85
-        },
-        "rating": {
-         "type": "WHOLE",
-         "value": 85
-        },
-        "type": "ENHANCED"
-       },
-       "enum": "INTELLECT",
-       "slug": "intellect",
-       "value": {
-        "type": "WHOLE",
-        "value": 85
-       }
-      },
-      {
-       "details": {
-        "base": {
-         "type": "WHOLE",
-         "value": 39
-        },
-        "bonus": {
-         "type": "WHOLE",
-         "value": 29
-        },
-        "effective": {
-         "type": "WHOLE",
-         "value": 68
-        },
-        "rating": {
-         "type": "WHOLE",
-         "value": 68
-        },
-        "type": "ENHANCED"
-       },
-       "enum": "STAMINA",
-       "slug": "stamina",
-       "value": {
-        "type": "WHOLE",
-        "value": 68
-       }
-      }
-     ]
-    },
-    {
-     "name": "Enhancements",
-     "stats": [
-      {
-       "details": {
-        "base": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "bonus": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "effective": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "rating": {
-         "type": "DECIMAL",
-         "value": 0
-        },
-        "type": "RATED"
-       },
-       "enum": "CRITICALSTRIKE",
-       "slug": "critical-strike",
-       "value": {
-        "type": "PERCENTAGE",
-        "value": 0
-       }
-      },
-      {
-       "details": {
-        "base": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "bonus": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "effective": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "rating": {
-         "type": "DECIMAL",
-         "value": 0
-        },
-        "type": "RATED"
-       },
-       "enum": "HASTE",
-       "slug": "haste",
-       "value": {
-        "type": "PERCENTAGE",
-        "value": 0
-       }
-      },
-      {
-       "details": {
-        "base": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "bonus": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "effective": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "rating": {
-         "type": "DECIMAL",
-         "value": 0
-        },
-        "type": "RATED"
-       },
-       "enum": "MASTERY",
-       "slug": "mastery",
-       "value": {
-        "type": "PERCENTAGE",
-        "value": 0
-       }
-      },
-      {
-       "enum": "BONUSARMOR",
-       "slug": "bonus-armor",
-       "value": {
-        "type": "WHOLE",
-        "value": 16
-       }
-      },
-      {
-       "details": {
-        "base": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "bonus": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "effective": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "rating": {
-         "type": "DECIMAL",
-         "value": 0
-        },
-        "type": "RATED"
-       },
-       "enum": "LEECH",
-       "slug": "leech",
-       "value": {
-        "type": "DECIMAL"
-       }
-      },
-      {
-       "enum": "VERSATILITY",
-       "slug": "versatility",
-       "value": {
-        "type": "WHOLE",
-        "value": 0
-       }
-      },
-      {
-       "details": {
-        "base": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "bonus": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "effective": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "rating": {
-         "type": "DECIMAL",
-         "value": 0
-        },
-        "type": "RATED"
-       },
-       "enum": "AVOIDANCE",
-       "slug": "avoidance",
-       "value": {
-        "type": "DECIMAL",
-        "value": 0
-       }
-      }
-     ]
-    },
-    {
-     "name": "Attack",
-     "stats": [
-      {
-       "enum": "DAMAGE",
-       "slug": "damage",
-       "value": {
-        "max": {
-         "type": "WHOLE",
-         "value": 58.357143
-        },
-        "min": {
-         "type": "WHOLE",
-         "value": 40.357143
-        },
-        "type": "RANGE"
-       }
-      },
-      {
-       "enum": "ATTACKPOWER",
-       "slug": "attack-power",
-       "value": {
-        "type": "WHOLE",
-        "value": 25
-       }
-      },
-      {
-       "enum": "ATTACKSPEED",
-       "slug": "attack-speed",
-       "value": {
-        "type": "DECIMAL",
-        "value": 2
-       }
-      },
-      {
-       "enum": "ATTACKDPS",
-       "slug": "attack-dps",
-       "value": {
-        "type": "DECIMAL",
-        "value": 16.452381
-       }
-      }
-     ]
-    },
-    {
-     "name": "Spell",
-     "stats": [
-      {
-       "enum": "SPELLPOWER",
-       "slug": "spell-power",
-       "value": {
-        "type": "WHOLE",
-        "value": 50
-       }
-      },
-      {
-       "enum": "MANAREGEN",
-       "slug": "mana-regen",
-       "value": {
-        "type": "DECIMAL",
-        "value": 86
-       }
-      }
-     ]
-    },
-    {
-     "name": "Defense",
-     "stats": [
-      {
-       "details": {
-        "base": {
-         "type": "WHOLE",
-         "value": 16
-        },
-        "bonus": {
-         "type": "WHOLE",
-         "value": 314
-        },
-        "effective": {
-         "type": "WHOLE",
-         "value": 330
-        },
-        "rating": {
-         "type": "WHOLE",
-         "value": 330
-        },
-        "type": "ENHANCED"
-       },
-       "enum": "ARMOR",
-       "slug": "armor",
-       "value": {
-        "type": "WHOLE",
-        "value": 330
-       }
-      },
-      {
-       "details": {
-        "base": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "bonus": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "effective": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "rating": {
-         "type": "DECIMAL",
-         "value": 0
-        },
-        "type": "RATED"
-       },
-       "enum": "DODGE",
-       "slug": "dodge",
-       "value": {
-        "type": "PERCENTAGE",
-        "value": 4.727
-       }
-      },
-      {
-       "details": {
-        "base": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "bonus": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "effective": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "rating": {
-         "type": "DECIMAL",
-         "value": 0
-        },
-        "type": "RATED"
-       },
-       "enum": "PARRY",
-       "slug": "parry",
-       "value": {
-        "type": "PERCENTAGE",
-        "value": 0
-       }
-      },
-      {
-       "details": {
-        "base": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "bonus": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "effective": {
-         "type": "PERCENTAGE",
-         "value": 0
-        },
-        "rating": {
-         "type": "DECIMAL",
-         "value": 0
-        },
-        "type": "RATED"
-       },
-       "enum": "BLOCK",
-       "slug": "block",
-       "value": {
-        "type": "PERCENTAGE",
-        "value": 0
-       }
-      }
-     ]
-    }
-   ],
-   "overview": [
-    {
-     "enum": "HEALTH",
-     "slug": "health",
-     "value": {
-      "type": "WHOLE",
-      "value": 851
-     }
-    },
-    {
-     "enum": "MANA",
-     "slug": "mana",
-     "value": {
-      "type": "WHOLE",
-      "value": 1597
-     }
-    },
-    {
-     "details": {
-      "base": {
-       "type": "WHOLE",
-       "value": 29
-      },
-      "bonus": {
-       "type": "WHOLE",
-       "value": 0
-      },
-      "effective": {
-       "type": "WHOLE",
-       "value": 29
-      },
-      "rating": {
-       "type": "WHOLE",
-       "value": 29
-      },
-      "type": "ENHANCED"
-     },
-     "enum": "STRENGTH",
-     "slug": "strength",
-     "value": {
-      "type": "WHOLE",
-      "value": 29
-     }
-    },
-    {
-     "details": {
-      "base": {
-       "type": "WHOLE",
-       "value": 54
-      },
-      "bonus": {
-       "type": "WHOLE",
-       "value": 31
-      },
-      "effective": {
-       "type": "WHOLE",
-       "value": 85
-      },
-      "rating": {
-       "type": "WHOLE",
-       "value": 85
-      },
-      "type": "ENHANCED"
-     },
-     "enum": "INTELLECT",
-     "slug": "intellect",
-     "value": {
-      "type": "WHOLE",
-      "value": 85
-     }
-    },
-    {
-     "details": {
-      "base": {
-       "type": "WHOLE",
-       "value": 29
-      },
-      "bonus": {
-       "type": "WHOLE",
-       "value": 6
-      },
-      "effective": {
-       "type": "WHOLE",
-       "value": 35
-      },
-      "rating": {
-       "type": "WHOLE",
-       "value": 35
-      },
-      "type": "ENHANCED"
-     },
-     "enum": "AGILITY",
-     "slug": "agility",
-     "value": {
-      "type": "WHOLE",
-      "value": 35
-     }
-    },
-    {
-     "details": {
-      "base": {
-       "type": "WHOLE",
-       "value": 39
-      },
-      "bonus": {
-       "type": "WHOLE",
-       "value": 29
-      },
-      "effective": {
-       "type": "WHOLE",
-       "value": 68
-      },
-      "rating": {
-       "type": "WHOLE",
-       "value": 68
-      },
-      "type": "ENHANCED"
-     },
-     "enum": "STAMINA",
-     "slug": "stamina",
-     "value": {
-      "type": "WHOLE",
-      "value": 68
-     }
-    },
-    {
-     "details": {
-      "base": {
-       "type": "PERCENTAGE",
-       "value": 0
-      },
-      "bonus": {
-       "type": "PERCENTAGE",
-       "value": 0
-      },
-      "effective": {
-       "type": "PERCENTAGE",
-       "value": 0
-      },
-      "rating": {
-       "type": "DECIMAL",
-       "value": 0
-      },
-      "type": "RATED"
-     },
-     "enum": "CRITICALSTRIKE",
-     "slug": "critical-strike",
-     "value": {
-      "type": "PERCENTAGE",
-      "value": 0
-     }
-    },
-    {
-     "details": {
-      "base": {
-       "type": "WHOLE",
-       "value": 62
-      },
-      "bonus": {
-       "type": "WHOLE",
-       "value": 27
-      },
-      "effective": {
-       "type": "WHOLE",
-       "value": 89
-      },
-      "rating": {
-       "type": "WHOLE",
-       "value": 89
-      },
-      "type": "ENHANCED"
-     },
-     "enum": "SPIRIT",
-     "slug": "spirit",
-     "value": {
-      "type": "WHOLE",
-      "value": 89
-     }
-    }
-   ]
-  },
   "surname": "Bober",
   "url": "/forever/eu/armory/character/dark-bober/",
   "render": {
@@ -2740,7 +2094,7 @@
        "enum": "NEUTRAL",
        "slug": "neutral"
       },
-      "value": 625
+      "value": 675
      },
      {
       "id": "everlook",
@@ -2754,7 +2108,7 @@
        "enum": "NEUTRAL",
        "slug": "neutral"
       },
-      "value": 625
+      "value": 675
      },
      {
       "id": "gadgetzan",
@@ -2768,7 +2122,7 @@
        "enum": "NEUTRAL",
        "slug": "neutral"
       },
-      "value": 625
+      "value": 675
      },
      {
       "id": "powderfuse",
@@ -2782,7 +2136,7 @@
        "enum": "NEUTRAL",
        "slug": "neutral"
       },
-      "value": 625
+      "value": 675
      },
      {
       "id": "ratchet",
@@ -2796,7 +2150,7 @@
        "enum": "NEUTRAL",
        "slug": "neutral"
       },
-      "value": 750
+      "value": 850
      }
     ]
    },
