@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-29T02:10:59.504Z",
+ "fetched": "2026-11-30T01:58:36.872Z",
  "source": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/dark-bober",
  "character": {
   "avatar": {
@@ -252,8 +252,8 @@
      }
     },
     "durability": {
-     "value": 15,
-     "display_string": "Durability 15 / 70"
+     "value": 67,
+     "display_string": "Durability 67 / 70"
     }
    },
    "foot": {
@@ -381,8 +381,8 @@
      }
     },
     "durability": {
-     "value": 5,
-     "display_string": "Durability 5 / 30"
+     "value": 28,
+     "display_string": "Durability 28 / 30"
     }
    },
    "hand": {
@@ -499,8 +499,8 @@
      }
     },
     "durability": {
-     "value": 7,
-     "display_string": "Durability 7 / 20"
+     "value": 19,
+     "display_string": "Durability 19 / 20"
     }
    },
    "head": {
@@ -616,17 +616,17 @@
      }
     },
     "durability": {
-     "value": 6,
-     "display_string": "Durability 6 / 45"
+     "value": 43,
+     "display_string": "Durability 43 / 45"
     }
    },
    "leftFinger": {
-    "id": 6414,
+    "id": 279845,
     "item": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/6414?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/279845?namespace=static-forever-eu"
      },
-     "id": 6414
+     "id": 279845
     },
     "slot": {
      "type": "FINGER_1",
@@ -635,25 +635,25 @@
     "quantity": 1,
     "context": 11,
     "quality": {
-     "type": "RARE",
-     "name": "Rare"
+     "type": "UNCOMMON",
+     "name": "Uncommon"
     },
-    "name": "Seal of Sylvanas",
+    "name": "Solid Gold Band",
     "media": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/6414?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/279845?namespace=static-forever-eu"
      },
-     "id": 6414,
+     "id": 279845,
      "content": {
       "_links": {
        "self": {
-        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/6414?namespace=static-forever-eu"
+        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/279845?namespace=static-forever-eu"
        }
       },
       "assets": [
        {
         "key": "icon",
-        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/133357.jpg"
+        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/133345.jpg"
        }
       ]
      }
@@ -683,28 +683,46 @@
     "stats": [
      {
       "type": {
-       "type": "STAMINA",
-       "name": "Stamina"
+       "type": "SPELL_DAMAGE_DONE",
+       "name": "Spell Damage"
       },
-      "value": 8,
+      "value": 4,
       "display": {
-       "display_string": "+8 Stamina",
+       "display_string": "+4 Spell Damage",
        "color": {
-        "r": 255,
+        "r": 0,
         "g": 255,
-        "b": 255,
+        "b": 0,
         "a": 1
        }
-      }
+      },
+      "is_equip_bonus": true
      },
      {
       "type": {
-       "type": "ATTACK_POWER",
-       "name": "Attack Power"
+       "type": "SPELL_HEALING_DONE",
+       "name": "Spell Healing"
       },
-      "value": 6,
+      "value": 11,
       "display": {
-       "display_string": "+6 Attack Power",
+       "display_string": "+11 Spell Healing",
+       "color": {
+        "r": 0,
+        "g": 255,
+        "b": 0,
+        "a": 1
+       }
+      },
+      "is_equip_bonus": true
+     },
+     {
+      "type": {
+       "type": "SPIRIT",
+       "name": "Spirit"
+      },
+      "value": 5,
+      "display": {
+       "display_string": "+5 Spirit",
        "color": {
         "r": 0,
         "g": 255,
@@ -716,14 +734,15 @@
      }
     ],
     "sell_price": {
-     "value": 1960,
+     "value": 10000,
      "display_strings": {
       "header": "Sell Price:",
-      "gold": "0",
-      "silver": "19",
-      "copper": "60"
+      "gold": "1",
+      "silver": "0",
+      "copper": "0"
      }
     },
+    "description": "A small prize in exchange for tremendous knowledge.",
     "is_subclass_hidden": true
    },
    "leg": {
@@ -826,8 +845,8 @@
      }
     },
     "durability": {
-     "value": 17,
-     "display_string": "Durability 17 / 50"
+     "value": 49,
+     "display_string": "Durability 49 / 50"
     }
    },
    "neck": {
@@ -1067,12 +1086,12 @@
     "is_subclass_hidden": true
    },
    "ranged": {
-    "id": 5250,
+    "id": 279847,
     "item": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/5250?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/279847?namespace=static-forever-eu"
      },
-     "id": 5250
+     "id": 279847
     },
     "slot": {
      "type": "RANGED",
@@ -1084,22 +1103,22 @@
      "type": "UNCOMMON",
      "name": "Uncommon"
     },
-    "name": "Charred Wand",
+    "name": "Unstable Power Core",
     "media": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/5250?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/279847?namespace=static-forever-eu"
      },
-     "id": 5250,
+     "id": 279847,
      "content": {
       "_links": {
        "self": {
-        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/5250?namespace=static-forever-eu"
+        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/279847?namespace=static-forever-eu"
        }
       },
       "assets": [
        {
         "key": "icon",
-        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/135139.jpg"
+        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/135143.jpg"
        }
       ]
      }
@@ -1128,32 +1147,32 @@
     },
     "weapon": {
      "damage": {
-      "min_value": 28,
-      "max_value": 52,
-      "display_string": "28 - 52 Fire Damage",
+      "min_value": 35,
+      "max_value": 66,
+      "display_string": "35 - 66 Arcane Damage",
       "damage_class": {
-       "type": "FIRE",
-       "name": "Fire"
+       "type": "ARCANE",
+       "name": "Arcane"
       }
      },
      "attack_speed": {
-      "value": 1800,
-      "display_string": "Speed 1.80"
+      "value": 1700,
+      "display_string": "Speed 1.70"
      },
      "dps": {
-      "value": 22.222221,
-      "display_string": "(22.2 damage per second)"
+      "value": 29.705881,
+      "display_string": "(29.7 damage per second)"
      }
     },
     "stats": [
      {
       "type": {
-       "type": "INTELLECT",
-       "name": "Intellect"
+       "type": "STAMINA",
+       "name": "Stamina"
       },
-      "value": 2,
+      "value": 4,
       "display": {
-       "display_string": "+2 Intellect",
+       "display_string": "+4 Stamina",
        "color": {
         "r": 255,
         "g": 255,
@@ -1161,46 +1180,29 @@
         "a": 1
        }
       }
-     },
-     {
-      "type": {
-       "type": "SPELL_POWER",
-       "name": "Spell Power"
-      },
-      "value": 2,
-      "display": {
-       "display_string": "+2 Spell Power",
-       "color": {
-        "r": 0,
-        "g": 255,
-        "b": 0,
-        "a": 1
-       }
-      },
-      "is_equip_bonus": true
      }
     ],
     "sell_price": {
-     "value": 2646,
+     "value": 5725,
      "display_strings": {
       "header": "Sell Price:",
       "gold": "0",
-      "silver": "26",
-      "copper": "46"
+      "silver": "57",
+      "copper": "25"
      }
     },
     "durability": {
-     "value": 26,
-     "display_string": "Durability 26 / 50"
+     "value": 54,
+     "display_string": "Durability 54 / 55"
     }
    },
    "rightFinger": {
-    "id": 15467,
+    "id": 6414,
     "item": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/15467?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/6414?namespace=static-forever-eu"
      },
-     "id": 15467
+     "id": 6414
     },
     "slot": {
      "type": "FINGER_2",
@@ -1209,25 +1211,25 @@
     "quantity": 1,
     "context": 11,
     "quality": {
-     "type": "UNCOMMON",
-     "name": "Uncommon"
+     "type": "RARE",
+     "name": "Rare"
     },
-    "name": "Inventor's League Ring",
+    "name": "Seal of Sylvanas",
     "media": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/15467?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/6414?namespace=static-forever-eu"
      },
-     "id": 15467,
+     "id": 6414,
      "content": {
       "_links": {
        "self": {
-        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/15467?namespace=static-forever-eu"
+        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/6414?namespace=static-forever-eu"
        }
       },
       "assets": [
        {
         "key": "icon",
-        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/133364.jpg"
+        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/133357.jpg"
        }
       ]
      }
@@ -1260,9 +1262,9 @@
        "type": "STAMINA",
        "name": "Stamina"
       },
-      "value": 4,
+      "value": 8,
       "display": {
-       "display_string": "+4 Stamina",
+       "display_string": "+8 Stamina",
        "color": {
         "r": 255,
         "g": 255,
@@ -1273,12 +1275,12 @@
      },
      {
       "type": {
-       "type": "SPIRIT",
-       "name": "Spirit"
+       "type": "ATTACK_POWER",
+       "name": "Attack Power"
       },
-      "value": 4,
+      "value": 6,
       "display": {
-       "display_string": "+4 Spirit",
+       "display_string": "+6 Attack Power",
        "color": {
         "r": 0,
         "g": 255,
@@ -1290,12 +1292,12 @@
      }
     ],
     "sell_price": {
-     "value": 8630,
+     "value": 1960,
      "display_strings": {
       "header": "Sell Price:",
       "gold": "0",
-      "silver": "86",
-      "copper": "30"
+      "silver": "19",
+      "copper": "60"
      }
     },
     "is_subclass_hidden": true
@@ -1413,8 +1415,8 @@
      }
     },
     "durability": {
-     "value": 10,
-     "display_string": "Durability 10 / 40"
+     "value": 40,
+     "display_string": "Durability 40 / 40"
     }
    },
    "waist": {
@@ -1529,8 +1531,8 @@
      }
     },
     "durability": {
-     "value": 5,
-     "display_string": "Durability 5 / 20"
+     "value": 19,
+     "display_string": "Durability 19 / 20"
     }
    },
    "weapon": {
@@ -1663,8 +1665,8 @@
      }
     },
     "durability": {
-     "value": 43,
-     "display_string": "Durability 43 / 65"
+     "value": 65,
+     "display_string": "Durability 65 / 65"
     }
    },
    "wrist": {
@@ -1775,8 +1777,8 @@
      }
     },
     "durability": {
-     "value": 5,
-     "display_string": "Durability 5 / 20"
+     "value": 20,
+     "display_string": "Durability 20 / 20"
     }
    }
   },
@@ -1788,10 +1790,10 @@
   },
   "isRemix": false,
   "lastUpdatedTimestamp": {
-   "epoch": 1795903780000,
-   "iso8601": "2026-11-28T22:09:40Z"
+   "epoch": 1795981118000,
+   "iso8601": "2026-11-29T19:38:38Z"
   },
-  "level": 30,
+  "level": 31,
   "media": {
    "main-sd-raw": {
     "url": "https://render.worldofwarcraft.com/forever-eu/character/180/11422388-main-sd-raw.png"
@@ -1821,7 +1823,7 @@
        "id": 2937,
        "maxSkillPoints": 150,
        "name": "Alchemy",
-       "skillPoints": 69
+       "skillPoints": 72
       }
      ]
     },
@@ -1837,7 +1839,7 @@
        "id": 2944,
        "maxSkillPoints": 150,
        "name": "Herbalism",
-       "skillPoints": 83
+       "skillPoints": 91
       }
      ]
     }
@@ -1908,7 +1910,7 @@
     },
     "id": "affliction",
     "name": "Affliction",
-    "spentPoints": 14,
+    "spentPoints": 15,
     "talents": [
      {
       "cast": "Passive",
@@ -1949,6 +1951,17 @@
       "id": 135450,
       "name": "Improved Bane of Agony",
       "rank": 2
+     },
+     {
+      "cast": "Instant",
+      "cooldown": "3 min cooldown",
+      "description": "Increases the effect of your next Curse of Weakness or Bane of Agony by 50%, or your next Curse of Exhaustion by 20%.  Lasts 30 sec.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/136132.jpg"
+      },
+      "id": 135447,
+      "name": "Amplify Curse",
+      "rank": 1
      }
     ]
    },
@@ -1984,6 +1997,778 @@
     ]
    }
   ],
+  "stats": {
+   "basic": {
+    "primary": [
+     {
+      "enum": "HEALTH",
+      "slug": "health",
+      "value": {
+       "type": "WHOLE",
+       "value": 958
+      }
+     },
+     {
+      "enum": "MANA",
+      "slug": "mana",
+      "value": {
+       "type": "WHOLE",
+       "value": 1579
+      }
+     },
+     {
+      "enum": "ITEMLEVEL",
+      "slug": "item-level",
+      "value": {
+       "type": "WHOLE"
+      }
+     },
+     {
+      "details": {
+       "base": {
+        "type": "PERCENTAGE",
+        "value": 0
+       },
+       "bonus": {
+        "type": "PERCENTAGE",
+        "value": 0
+       },
+       "effective": {
+        "type": "PERCENTAGE",
+        "value": 0
+       },
+       "rating": {
+        "type": "DECIMAL",
+        "value": 0
+       },
+       "type": "RATED"
+      },
+      "enum": "MOVEMENTSPEED",
+      "slug": "movement-speed",
+      "value": {
+       "type": "DECIMAL",
+       "value": 0
+      }
+     }
+    ],
+    "secondary": [
+     {
+      "enum": "DAMAGE",
+      "slug": "damage",
+      "value": {
+       "max": {
+        "type": "WHOLE",
+        "value": 32.857143
+       },
+       "min": {
+        "type": "WHOLE",
+        "value": 18.857143
+       },
+       "type": "RANGE"
+      }
+     },
+     {
+      "enum": "ATTACKPOWER",
+      "slug": "attack-power",
+      "value": {
+       "type": "WHOLE",
+       "value": 25
+      }
+     },
+     {
+      "enum": "ATTACKSPEED",
+      "slug": "attack-speed",
+      "value": {
+       "type": "DECIMAL",
+       "value": 2
+      }
+     }
+    ]
+   },
+   "groups": [
+    {
+     "name": "General",
+     "stats": [
+      {
+       "enum": "HEALTH",
+       "slug": "health",
+       "value": {
+        "type": "WHOLE",
+        "value": 958
+       }
+      },
+      {
+       "enum": "MANA",
+       "slug": "mana",
+       "value": {
+        "type": "WHOLE",
+        "value": 1579
+       }
+      },
+      {
+       "enum": "ITEMLEVEL",
+       "slug": "item-level",
+       "value": {
+        "type": "WHOLE"
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "MOVEMENTSPEED",
+       "slug": "movement-speed",
+       "value": {
+        "type": "DECIMAL",
+        "value": 0
+       }
+      }
+     ]
+    },
+    {
+     "name": "Attributes",
+     "stats": [
+      {
+       "details": {
+        "base": {
+         "type": "WHOLE",
+         "value": 29
+        },
+        "bonus": {
+         "type": "WHOLE",
+         "value": 0
+        },
+        "effective": {
+         "type": "WHOLE",
+         "value": 29
+        },
+        "rating": {
+         "type": "WHOLE",
+         "value": 29
+        },
+        "type": "ENHANCED"
+       },
+       "enum": "STRENGTH",
+       "slug": "strength",
+       "value": {
+        "type": "WHOLE",
+        "value": 29
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "WHOLE",
+         "value": 30
+        },
+        "bonus": {
+         "type": "WHOLE",
+         "value": 6
+        },
+        "effective": {
+         "type": "WHOLE",
+         "value": 36
+        },
+        "rating": {
+         "type": "WHOLE",
+         "value": 36
+        },
+        "type": "ENHANCED"
+       },
+       "enum": "AGILITY",
+       "slug": "agility",
+       "value": {
+        "type": "WHOLE",
+        "value": 36
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "WHOLE",
+         "value": 56
+        },
+        "bonus": {
+         "type": "WHOLE",
+         "value": 23
+        },
+        "effective": {
+         "type": "WHOLE",
+         "value": 79
+        },
+        "rating": {
+         "type": "WHOLE",
+         "value": 79
+        },
+        "type": "ENHANCED"
+       },
+       "enum": "INTELLECT",
+       "slug": "intellect",
+       "value": {
+        "type": "WHOLE",
+        "value": 79
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "WHOLE",
+         "value": 40
+        },
+        "bonus": {
+         "type": "WHOLE",
+         "value": 34
+        },
+        "effective": {
+         "type": "WHOLE",
+         "value": 74
+        },
+        "rating": {
+         "type": "WHOLE",
+         "value": 74
+        },
+        "type": "ENHANCED"
+       },
+       "enum": "STAMINA",
+       "slug": "stamina",
+       "value": {
+        "type": "WHOLE",
+        "value": 74
+       }
+      }
+     ]
+    },
+    {
+     "name": "Enhancements",
+     "stats": [
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "CRITICALSTRIKE",
+       "slug": "critical-strike",
+       "value": {
+        "type": "PERCENTAGE",
+        "value": 0.4387999
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "HASTE",
+       "slug": "haste",
+       "value": {
+        "type": "PERCENTAGE",
+        "value": 0
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "MASTERY",
+       "slug": "mastery",
+       "value": {
+        "type": "PERCENTAGE",
+        "value": 0
+       }
+      },
+      {
+       "enum": "BONUSARMOR",
+       "slug": "bonus-armor",
+       "value": {
+        "type": "WHOLE",
+        "value": 16
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "LEECH",
+       "slug": "leech",
+       "value": {
+        "type": "DECIMAL"
+       }
+      },
+      {
+       "enum": "VERSATILITY",
+       "slug": "versatility",
+       "value": {
+        "type": "WHOLE",
+        "value": 0
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "AVOIDANCE",
+       "slug": "avoidance",
+       "value": {
+        "type": "DECIMAL",
+        "value": 0
+       }
+      }
+     ]
+    },
+    {
+     "name": "Attack",
+     "stats": [
+      {
+       "enum": "DAMAGE",
+       "slug": "damage",
+       "value": {
+        "max": {
+         "type": "WHOLE",
+         "value": 32.857143
+        },
+        "min": {
+         "type": "WHOLE",
+         "value": 18.857143
+        },
+        "type": "RANGE"
+       }
+      },
+      {
+       "enum": "ATTACKPOWER",
+       "slug": "attack-power",
+       "value": {
+        "type": "WHOLE",
+        "value": 25
+       }
+      },
+      {
+       "enum": "ATTACKSPEED",
+       "slug": "attack-speed",
+       "value": {
+        "type": "DECIMAL",
+        "value": 2
+       }
+      },
+      {
+       "enum": "ATTACKDPS",
+       "slug": "attack-dps",
+       "value": {
+        "type": "DECIMAL",
+        "value": 16.160715
+       }
+      }
+     ]
+    },
+    {
+     "name": "Spell",
+     "stats": [
+      {
+       "enum": "SPELLPOWER",
+       "slug": "spell-power",
+       "value": {
+        "type": "WHOLE",
+        "value": 70
+       }
+      },
+      {
+       "enum": "MANAREGEN",
+       "slug": "mana-regen",
+       "value": {
+        "type": "DECIMAL",
+        "value": 91
+       }
+      }
+     ]
+    },
+    {
+     "name": "Defense",
+     "stats": [
+      {
+       "details": {
+        "base": {
+         "type": "WHOLE",
+         "value": 16
+        },
+        "bonus": {
+         "type": "WHOLE",
+         "value": 316
+        },
+        "effective": {
+         "type": "WHOLE",
+         "value": 332
+        },
+        "rating": {
+         "type": "WHOLE",
+         "value": 332
+        },
+        "type": "ENHANCED"
+       },
+       "enum": "ARMOR",
+       "slug": "armor",
+       "value": {
+        "type": "WHOLE",
+        "value": 332
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "DODGE",
+       "slug": "dodge",
+       "value": {
+        "type": "PERCENTAGE",
+        "value": 4.3588
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "PARRY",
+       "slug": "parry",
+       "value": {
+        "type": "PERCENTAGE",
+        "value": 0
+       }
+      },
+      {
+       "details": {
+        "base": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "bonus": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "effective": {
+         "type": "PERCENTAGE",
+         "value": 0
+        },
+        "rating": {
+         "type": "DECIMAL",
+         "value": 0
+        },
+        "type": "RATED"
+       },
+       "enum": "BLOCK",
+       "slug": "block",
+       "value": {
+        "type": "PERCENTAGE",
+        "value": 0
+       }
+      }
+     ]
+    }
+   ],
+   "overview": [
+    {
+     "enum": "HEALTH",
+     "slug": "health",
+     "value": {
+      "type": "WHOLE",
+      "value": 958
+     }
+    },
+    {
+     "enum": "MANA",
+     "slug": "mana",
+     "value": {
+      "type": "WHOLE",
+      "value": 1579
+     }
+    },
+    {
+     "details": {
+      "base": {
+       "type": "WHOLE",
+       "value": 29
+      },
+      "bonus": {
+       "type": "WHOLE",
+       "value": 0
+      },
+      "effective": {
+       "type": "WHOLE",
+       "value": 29
+      },
+      "rating": {
+       "type": "WHOLE",
+       "value": 29
+      },
+      "type": "ENHANCED"
+     },
+     "enum": "STRENGTH",
+     "slug": "strength",
+     "value": {
+      "type": "WHOLE",
+      "value": 29
+     }
+    },
+    {
+     "details": {
+      "base": {
+       "type": "WHOLE",
+       "value": 56
+      },
+      "bonus": {
+       "type": "WHOLE",
+       "value": 23
+      },
+      "effective": {
+       "type": "WHOLE",
+       "value": 79
+      },
+      "rating": {
+       "type": "WHOLE",
+       "value": 79
+      },
+      "type": "ENHANCED"
+     },
+     "enum": "INTELLECT",
+     "slug": "intellect",
+     "value": {
+      "type": "WHOLE",
+      "value": 79
+     }
+    },
+    {
+     "details": {
+      "base": {
+       "type": "WHOLE",
+       "value": 30
+      },
+      "bonus": {
+       "type": "WHOLE",
+       "value": 6
+      },
+      "effective": {
+       "type": "WHOLE",
+       "value": 36
+      },
+      "rating": {
+       "type": "WHOLE",
+       "value": 36
+      },
+      "type": "ENHANCED"
+     },
+     "enum": "AGILITY",
+     "slug": "agility",
+     "value": {
+      "type": "WHOLE",
+      "value": 36
+     }
+    },
+    {
+     "details": {
+      "base": {
+       "type": "WHOLE",
+       "value": 40
+      },
+      "bonus": {
+       "type": "WHOLE",
+       "value": 34
+      },
+      "effective": {
+       "type": "WHOLE",
+       "value": 74
+      },
+      "rating": {
+       "type": "WHOLE",
+       "value": 74
+      },
+      "type": "ENHANCED"
+     },
+     "enum": "STAMINA",
+     "slug": "stamina",
+     "value": {
+      "type": "WHOLE",
+      "value": 74
+     }
+    },
+    {
+     "details": {
+      "base": {
+       "type": "PERCENTAGE",
+       "value": 0
+      },
+      "bonus": {
+       "type": "PERCENTAGE",
+       "value": 0
+      },
+      "effective": {
+       "type": "PERCENTAGE",
+       "value": 0
+      },
+      "rating": {
+       "type": "DECIMAL",
+       "value": 0
+      },
+      "type": "RATED"
+     },
+     "enum": "CRITICALSTRIKE",
+     "slug": "critical-strike",
+     "value": {
+      "type": "PERCENTAGE",
+      "value": 0.4387999
+     }
+    },
+    {
+     "details": {
+      "base": {
+       "type": "WHOLE",
+       "value": 66
+      },
+      "bonus": {
+       "type": "WHOLE",
+       "value": 30
+      },
+      "effective": {
+       "type": "WHOLE",
+       "value": 96
+      },
+      "rating": {
+       "type": "WHOLE",
+       "value": 96
+      },
+      "type": "ENHANCED"
+     },
+     "enum": "SPIRIT",
+     "slug": "spirit",
+     "value": {
+      "type": "WHOLE",
+      "value": 96
+     }
+    }
+   ]
+  },
   "surname": "Bober",
   "url": "/forever/eu/armory/character/dark-bober/",
   "render": {
@@ -2073,7 +2858,7 @@
        "enum": "HONORED",
        "slug": "honored"
       },
-      "value": 5582
+      "value": 5732
      }
     ]
    },
