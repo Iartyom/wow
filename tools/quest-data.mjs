@@ -9,8 +9,8 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CACHE = path.join(ROOT, "tools", ".questdb");
-const SV = path.join(ROOT, "docs", "sync", "GrimoireSync.lua");
-const OUT = path.join(ROOT, "docs", "sync", "quests.json");
+const SV = process.env.GS_SV || path.join(ROOT, "docs", "sync", "GrimoireSync.lua");   // env overrides: test runs on a copy
+const OUT = process.env.GS_OUT || path.join(ROOT, "docs", "sync", "quests.json");
 const RAW = "https://raw.githubusercontent.com/Questie/QuestieDB/HEAD/";
 const FILES = {
   "foreverQuestDB.lua": "data/Forever/foreverQuestDB.lua", "foreverNpcDB.lua": "data/Forever/foreverNpcDB.lua",
@@ -147,6 +147,84 @@ function bagItemUses(logIds){
   return out;
 }
 
+
+// ---- "Where to go next" (page: Chapter III) ----
+// Snapshots in the synced file that carry completed-quest ids (addon 1.4.1+): [{class, race, level, qdone:Set}].
+// Generic line walker over the SavedVariables layout: `["k"] = {` opens, `}` closes, `["k"] = v,` sets a field.
+function doneSnapshots(){
+  const stack = [{}], found = {};
+  for(const line of fs.readFileSync(SV, "utf8").split("\n")){
+    let m;
+    if((m = /^\s*(?:\["([^"]+)"\]|\[\d+\])\s*=\s*\{\s*(\},?)?\s*$/.exec(line)) || /^\s*\{\s*$/.test(line)){
+      if(!(m && m[2])) stack.push({}); continue; }
+    if(/^\s*\},?(\s*--.*)?$/.test(line)){
+      const o = stack.pop();
+      if(o && o.qdone != null && o.class){ const f = found[o.class]; if(!f || (+o.time || 0) >= (+f.time || 0)) found[o.class] = o; }
+      continue; }
+    if((m = /^\s*\["(class|race|qdone)"\]\s*=\s*"(.*)",?\s*$/.exec(line)) || (m = /^\s*\["(level|time)"\]\s*=\s*(\d+),?\s*$/.exec(line))){
+      const top = stack[stack.length - 1]; if(top[m[1]] === undefined) top[m[1]] = m[2]; }
+  }
+  return Object.values(found).map(o => ({ class: o.class, race: o.race, level: +o.level, time: +o.time || 0,
+    qdone: new Set(String(o.qdone).split(",").filter(Boolean).map(Number)) }));
+}
+const RACE_BIT = { Human: 1, Orc: 2, Dwarf: 4, NightElf: 8, Scourge: 16, Tauren: 32, Gnome: 64, Troll: 128 };
+const CLASS_BIT = { WARRIOR: 1, PALADIN: 2, HUNTER: 4, ROGUE: 8, PRIEST: 16, SHAMAN: 64, MAGE: 128, WARLOCK: 256, DRUID: 1024 };
+// Every quest this character could still do: right race/class/faction, not done, not repeatable or a
+// profession quest, prerequisites done or themselves still doable (so a chain's later steps count too).
+// Output per class: pool = [[id, zone, questLvl, reqLvl, xp, chain(0/1), dungeon(0/1), giver, x, y]], zones = {zone:[done,total]}.
+function nextPools(all, areaName, dung, xpAll, logIds){
+  const snaps = doneSnapshots(); if(!snaps.length) return null;
+  // Quest givers: needed for faction (an Alliance-only giver = not for you) and for the "pick up from" hint.
+  const giverIds = new Set();
+  for(const q of Object.values(all)) ((q[1] || [])[0] || []).forEach(n => giverIds.add(n));
+  const givers = entries("foreverNpcDB.lua", giverIds);
+  const spot = n => { const e = givers[n]; if(!e || !e[6]) return null;
+    let best = null; for(const [a, pts] of Object.entries(e[6])) if(Array.isArray(pts) && (!best || pts.length > best[1].length)) best = [a, pts];
+    return best && best[1][0] ? { map: areaName(best[0]), x: best[1][0][0], y: best[1][0][1] } : null; };
+  const out = {};
+  for(const sn of snaps){
+    const rb = RACE_BIT[sn.race] || 0, cb = CLASS_BIT[sn.class] || 0, side = rb & 178 ? "H" : "A", done = sn.qdone;
+    const ok = {};
+    for(const [id, q] of Object.entries(all)){
+      const races = q[5] ? q[5] % 4294967296 : 0;   // Forever adds bits above 2^32; the classic races are the low ones
+      if(races && rb && !(races & rb)) continue;
+      if(q[6] && cb && !(q[6] & cb)) continue;
+      if((q[23] || 0) & 3) continue;                  // repeatable / needs a world event
+      if(q[17]) continue;                             // profession quest
+      if((q[15] || []).some(x => done.has(x))) continue;   // exclusive with one you already did
+      if(q[26] && done.has(q[26])) continue;          // breadcrumb to a quest you already did
+      const gs = ((q[1] || [])[0] || []);
+      if(gs.length && !gs.some(n => givers[n] && String(givers[n][12] || "").includes(side))) continue;
+      ok[id] = q;
+    }
+    // Per-zone progress: of the quests you could ever do in a zone, how many are done.
+    const zoneOf = (id, q) => { const z = q[16] > 0 ? areaName(q[16]) : null;
+      if(z) return { zone: dung[q[16]] ? (dung[q[16]].door && dung[q[16]].door.map) || dung[q[16]].parent || z : z, dun: !!dung[q[16]] };
+      const g = ((q[1] || [])[0] || [])[0], sp = g != null && spot(g); return sp && sp.map ? { zone: sp.map, dun: false } : null; };
+    const zones = {};
+    for(const [id, q] of Object.entries(ok)){ const z = zoneOf(id, q); if(!z || z.dun) continue;
+      const c = zones[z.zone] ||= [0, 0]; c[1]++; if(done.has(+id)) c[0]++; }
+    // Reachable = prerequisites done, or reachable themselves (fixpoint; chains are short so a few passes do).
+    const reach = new Set(Object.keys(ok).filter(id => !done.has(+id)).map(Number));
+    const preOK = q => (q[11] || []).every(x => done.has(x) || reach.has(x)) && (!(q[12] || []).length || q[12].some(x => done.has(x) || reach.has(x)));
+    for(let pass = 0; pass < 8; pass++){ let changed = false;
+      for(const id of [...reach]) if(!preOK(ok[id])){ reach.delete(id); changed = true; }
+      if(!changed) break; }
+    const now = q => (q[11] || []).every(x => done.has(x)) && (!(q[12] || []).length || q[12].some(x => done.has(x)));
+    const pool = [];
+    for(const id of reach){
+      const q = ok[id], lvl = q[4] > 0 ? q[4] : q[3] || 0;
+      if(logIds.has(id) || lvl < sn.level - 8 || lvl > sn.level + 14) continue;   // window keeps the file small; the page re-filters by its level slider
+      const z = zoneOf(id, q); if(!z) continue;
+      const g = ((q[1] || [])[0] || [])[0], gn = g != null && givers[g], sp = g != null && spot(g);
+      pool.push([id, z.zone, lvl, q[3] || 0, xpAll[id] || 0, now(q) ? 0 : 1, z.dun ? 1 : 0, gn ? gn[0] : null,
+        sp && sp.map === z.zone ? sp.x : null, sp && sp.map === z.zone ? sp.y : null]);
+    }
+    out[sn.class] = { level: sn.level, pool, zones };
+  }
+  return out;
+}
+
 async function main(){
   if(process.argv.includes("--fetch") || !fs.existsSync(path.join(CACHE, "foreverQuestDB.lua"))) await fetchAll();
   const ids = logQuestIds();
@@ -167,7 +245,7 @@ async function main(){
   const areaName = a => area[a] || (dung[a] && dung[a].name) || null;
   const xpDB = {};
   for(const line of fs.readFileSync(path.join(CACHE, "xpDB-classic.lua"), "utf8").split("\n")){
-    const m = /^\s*\[(\d+)\]\s*=\s*\{(\d+),\s*(\d+)\}/.exec(line); if(m && ids.has(+m[1])) xpDB[m[1]] = +m[3];
+    const m = /^\s*\[(\d+)\]\s*=\s*\{(\d+),\s*(\d+)\}/.exec(line); if(m) xpDB[m[1]] = +m[3];   // all quests: the zone ranking needs them too
   }
 
   const quests = entries("foreverQuestDB.lua", ids);
@@ -282,7 +360,13 @@ async function main(){
       next: q[21] && nextQ[q[21]] ? { id: q[21], name: nextQ[q[21]][0] } : null
     };
   }
-  const json = JSON.stringify({ built: Math.floor(Date.now() / 1000), source: "QuestieDB Forever (GPL-3.0)", quests: out, bagItems: bagItemUses(ids) });
+  const allQ = {};
+  for(const line of fs.readFileSync(path.join(CACHE, "foreverQuestDB.lua"), "utf8").split("\n")){
+    const m = /^\[(\d+)\] = \{/.exec(line); if(!m) continue;
+    try{ allQ[m[1]] = parseLua(line, line.indexOf("{")).v; }catch(e){}
+  }
+  const json = JSON.stringify({ built: Math.floor(Date.now() / 1000), source: "QuestieDB Forever (GPL-3.0)", quests: out, bagItems: bagItemUses(ids),
+    next: nextPools(allQ, areaName, dung, xpDB, ids) });
   const prev = fs.existsSync(OUT) ? fs.readFileSync(OUT, "utf8") : "";
   // Same quests, same data: don't touch the file (keeps sync commits quiet).
   if(prev && prev.replace(/"built":\d+,/, "") === json.replace(/"built":\d+,/, "")){ console.log("quests.json unchanged"); return; }

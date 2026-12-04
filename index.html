@@ -339,6 +339,7 @@ svg text.lv{font-family:var(--f-mono);font-size:9.5px;fill:var(--muted)}
 svg text.sea{font-family:var(--f-display);fill:var(--sea-2);font-size:18px;letter-spacing:.3em;stroke-width:0;font-style:italic}
 
 /* ---- route ---- */
+.nextz{margin-bottom:var(--s4)} .nextz ol{margin:var(--s2) 0 0;padding-left:1.4em} .nextz li{margin-bottom:var(--s2)}
 ol.route{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--s3)}
 .step{display:grid;grid-template-columns:88px minmax(0,1fr);gap:var(--s4);background:var(--surface);border:1px solid var(--line);padding:var(--s4)}
 .step.now{border-color:var(--fel);box-shadow:0 0 0 1px var(--fel-dim),0 0 24px -8px rgba(143,220,90,.35)}
@@ -1280,6 +1281,7 @@ section:not(.fold) .foldwhy{display:none}
 <section id="route">
   <div class="wrap">
     <header><p class="eyebrow">Chapter III</p><h2>Leveling route, 1 → 60</h2><p>A mix of questing and dungeons. The bracket that matches your level is highlighted. Tick a bracket when you finish it.</p></header>
+    <div id="routeNext"></div>
     <ol class="route" id="routeList"></ol>
     <p><button type="button" class="foldbtn" id="routeMore"></button></p>
   </div>
@@ -1716,7 +1718,7 @@ section:not(.fold) .foldwhy{display:none}
 </script>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
-<footer><div class="wrap"><p class="upd-site">Site last updated <b id="siteBuilt" data-t="2026-11-22T18:27:39Z"></b> · game data <b id="gameUpd">—</b></p>First built Nov 3, 2026, the day before launch, from beta data. On the Claude page your progress saves to your Claude account. On the GitHub site, ticks are kept in that browser, and game data comes from the sync file.</div></footer>
+<footer><div class="wrap"><p class="upd-site">Site last updated <b id="siteBuilt" data-t="2026-12-04T12:06:17Z"></b> · game data <b id="gameUpd">—</b></p>First built Nov 3, 2026, the day before launch, from beta data. On the Claude page your progress saves to your Claude account. On the GitHub site, ticks are kept in that browser, and game data comes from the sync file.</div></footer>
 
 <script>
 /* Forsaken Grimoire: static guide content + a per-viewer progress tracker.
@@ -2954,14 +2956,55 @@ function renderWeights(){
    step-by-step plan that starts where you stand, and quest areas on the zone maps. */
 let questDB = {};          // quest id -> QuestieDB record (quests in your log only)
 let bagLast = null, qlLast = null;   // last bag-cleanup buckets and quest plan, read by renderNow
+let questNext = {};        // class -> {level, pool, zones}: quests you can still do (quest-data.mjs nextPools, addon 1.4.1+)
 let questBag = {};         // quest item id in your bags -> {name, uses:[{id,name,how,log,chain}]} (quest-data.mjs)
 let qFocus = null;         // quest id highlighted on the map (Map button); null = all quests
 async function autoFetchQuests(){
   try{ const r = await fetch("sync/quests.json", {cache:"no-store"}); if(!r.ok) return;
-       const j = await r.json(); questDB = j.quests || {}; questBag = j.bagItems || {}; renderQuestLog(); if(realMode && zoneView) openZoneMap(zoneView, zoneIsCity); }catch(e){}
+       const j = await r.json(); questDB = j.quests || {}; questBag = j.bagItems || {}; questNext = j.next || {}; nextCache = {}; renderRoute(); renderQuestLog(); if(realMode && zoneView) openZoneMap(zoneView, zoneIsCity); }catch(e){}
 }
 // Highest quest level that is grey (no real XP) for a character level, Classic formula.
 function greyMax(L){ return L<=5 ? 0 : L<=39 ? L - Math.floor(L/10) - 5 : L - Math.floor(L/5) - 1; }
+// ---- Where to go next: zones ranked by the XP of quests you have NOT done yet ----
+// Pool rows: [id, zone, questLvl, reqLvl, xp, chain, dungeon, giver, x, y] (see tools/quest-data.mjs nextPools).
+// Classic quest XP drops for quests 6+ levels below you; grey quests are skipped entirely.
+const xpMod = (ql, L) => { const d = L - ql; return d <= 5 ? 1 : d === 6 ? .8 : d === 7 ? .6 : d === 8 ? .4 : d === 9 ? .2 : .1; };
+let nextCache = {};
+function nextZones(L){
+  const nx = questNext[CHARS[CHAR].cls]; if(!nx) return null;
+  const key = CHAR+":"+L; if(nextCache[key]) return nextCache[key];
+  const z = {};
+  for(const [id, zone, ql, req, xp, chain, dun, giver, x, y] of nx.pool){
+    // Real zones only: cities (class/breadcrumb quests) and battlegrounds aren't places to level.
+    if(!ZONES[zone] || PVP_ZONES.test(zone)) continue;
+    // Takeable now (or within a level) and not red; red quests come up as you level.
+    if(req > L + 1 || ql > L + 3 || ql <= greyMax(L)) continue;
+    const e = z[zone] ||= {zone, n:0, chain:0, dun:0, xp:0, lo:99, hi:0, givers:{}};
+    const val = (xp || 0) * xpMod(ql, L) * (chain ? .6 : 1);   // a chain step needs the earlier steps first: worth a bit less
+    if(dun){ e.dun++; continue; }   // dungeon quests: mentioned, not scored (they need a group)
+    e.xp += val; e.n++; if(chain) e.chain++;
+    e.lo = Math.min(e.lo, ql); e.hi = Math.max(e.hi, ql);
+    if(giver && !chain){ const g = e.givers[giver] ||= {name:giver, n:0, x, y}; g.n++; }
+  }
+  const prog = nx.zones || {};
+  const list = Object.values(z).filter(e=>e.n >= 3).map(e=>({...e, done:(prog[e.zone]||[0,0])[0], total:(prog[e.zone]||[0,0])[1],
+    givers:Object.values(e.givers).sort((a,b)=>b.n-a.n).slice(0,3)})).sort((a,b)=>b.xp-a.xp);
+  return nextCache[key] = {list, top:new Set(list.slice(0,4).map(e=>e.zone)), synced:nx.level};
+}
+function renderRouteNext(){
+  const box = $("#routeNext"); if(!box) return;
+  const L = state.level, nz = nextZones(L);
+  if(!nz){ box.innerHTML = `<p class="muted">Ranking zones by the quests you have left needs addon 1.4.1: install it, <kbd>/reload</kbd> in game, and sync.</p>`; return; }
+  const k = n => n >= 1000 ? (n/1000).toFixed(1).replace(/\.0$/,"")+"k" : Math.round(n);
+  const here = mapZoneOf(state.game && ((state.game.pos && state.game.pos.name) || state.game.zone));
+  box.innerHTML = `<section class="ggp nextz"><h4>Best zones for level ${L} right now</h4>
+    <p class="muted gg-note">Ranked by the XP of quests you haven't done yet and can take at ${L} (not red, not grey). Quests already in your log and zones you've cleared don't count.${nz.synced!==L?` Your synced level is ${nz.synced}; the slider is at ${L}.`:""}</p><ol>`+
+    nz.list.slice(0,5).map((e,i)=>`<li><b>${esc(e.zone)}</b>${e.zone===here?' <span class="badge">you are here</span>':""}${ZONES[e.zone]?.cont!==ZONES[here]?.cont&&here?' <span class="muted">· other continent</span>':""}`+
+      ` <span class="mono">~${k(e.xp)} XP</span><br><span class="muted">${e.n} quests, levels ${e.lo}–${e.hi}${e.chain?` (${e.chain} unlock as you go)`:""}`+
+      `${e.total?` · you've done ${e.done} of ${e.total} here`:""}${e.dun?` · +${e.dun} dungeon quests`:""}</span>`+
+      (e.givers.length?`<br><span class="muted">Pick up from: ${e.givers.map(g=>`${esc(g.name)} (${g.n})${g.x!=null?` <span class="mono">${g.x}, ${g.y}</span>`:""}`).join(" · ")}</span>`:"")+`</li>`).join("")+
+    `</ol>${nz.list.length?"":`<p class="muted">No zone has 3+ quests left at your level: run dungeons or grind to the next level.</p>`}</section>`;
+}
 function questColor(ql, L){
   const d = ql - L;
   return d>=5 ? "red" : d>=3 ? "orange" : d>=-2 ? "yellow" : ql>greyMax(L) ? "green" : "grey";
@@ -3046,6 +3089,10 @@ function questInfo(q, L, here){
     dunName = dn; }
   else if(elite){ v = "group"; why = `The target is ${esc(open.flatMap(o=>o.targets).find(t=>t.rank)?.rank||"elite")}. Don't try it solo at ${L}: find a group or skip it.`; }
   else if(here2){ v = "now"; why = "In the zone you're in."; }
+  // Off-route rule: a low-XP quest (green), or a single yellow one on the other continent, whose work is in a
+  // zone that isn't one of your best zones right now, costs a trip for little XP. Needs the zone ranking (addon 1.4.1).
+  else if(target && nextZones(L) && !nextZones(L).top.has(mapZoneOf(target.map)) && (col==="green" || (far && col==="yellow" && (d && d.xp || 0) < 3000))){
+    v = "drop"; why = `Off your route: it sends you to ${esc(target.map)}${far?" on the other continent":""}, which isn't one of your best zones now, for ${col==="green"?"little XP (green)":"one quest"}. Abandon it to free the log.`; }
   else if(far){ v = "far"; why = `${esc(target.map)}, on the other continent: part of the second leg of your plan.`; }
   else { v = "way"; why = target ? `In ${esc(target.map)}.` : (d ? "" : "Not in the quest database (likely new in Forever): follow the quest text in game."); }
   if(safeRed && ["now","way","far"].includes(v)){
@@ -3680,6 +3727,7 @@ function routeNear(L){
   return new Set(ROUTE.slice(Math.max(0,j), j + 2).map(r=>r.id));
 }
 function renderRoute(){
+  renderRouteNext();
   const L = state.level, near = routeNear(L);
   const shown = routeAll ? ROUTE : ROUTE.filter(r=>near.has(r.id));
   const mb = $("#routeMore");

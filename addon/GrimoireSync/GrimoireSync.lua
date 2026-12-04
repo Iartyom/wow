@@ -295,9 +295,17 @@ local function countCompletedQuests()
     t = safe(C_QuestLog.GetAllCompletedQuestIDs)
   end
   if type(t) ~= "table" then return nil end
-  local c = 0
-  for _ in pairs(t) do c = c + 1 end
-  return c
+  local c, ids = 0, {}
+  -- Old API: {[questId]=true}; modern API: {questId, ...}. Accept both shapes.
+  for k, v in pairs(t) do
+    c = c + 1
+    local id = (v == true) and k or v
+    if type(id) == "number" then ids[#ids + 1] = id end
+  end
+  table.sort(ids)
+  -- One comma string, not a table: keeps SavedVariables small and lets tools/quest-data.mjs read it with one regex.
+  -- The page uses it to rank zones by quests you have NOT done yet ("where to go next").
+  return c, table.concat(ids, ",")
 end
 
 
@@ -911,6 +919,7 @@ local function snapshot(event)
   -- would overwrite good values with zeros, so skip it: the file still gets the last good snapshot.
   local xpMax = safe(UnitXPMax, "player")
   if (not xpMax or xpMax == 0) and (level or 0) < 60 then return end
+  local nDone, qdone = countCompletedQuests()
   GrimoireSyncDB.last = {
     v = 1,
     -- name/realm are stripped by tools/sync.ps1 before anything is pushed to the public repo
@@ -926,7 +935,8 @@ local function snapshot(event)
     pos = playerPos(),
     npcs = GrimoireSyncDB.npcs,
     money = safe(GetMoney),
-    quests = countCompletedQuests(),
+    quests = nDone,
+    qdone = qdone,   -- 1.4.1: completed quest ids "1,2,3" (per character; feeds the page's zone ranking)
     demons = scanDemons(),
     profs = scanProfessions(),
     profMax = profMax,
@@ -1452,7 +1462,7 @@ local function trainerReport(level, only)
   if #unseen > 0 then say("Summon your " .. table.concat(unseen, " / ") .. " once so I can check its spells.") end
 end
 
--- Nameplate mark: a quest icon plus "3/8" next to the health bar of mobs you still need.
+-- Nameplate mark: "3/8" plus a quest icon left of the health bar of mobs you still need.
 -- Needs enemy nameplates on (V). Display only, like the tooltip line.
 local function plateMark(unit)
   local plate = C_NamePlate and C_NamePlate.GetNamePlateForUnit and safe(C_NamePlate.GetNamePlateForUnit, unit)
@@ -1465,12 +1475,15 @@ local function plateMark(unit)
     m:SetSize(48, 16)
     local uf = plate.UnitFrame
     local anchor = (uf and (uf.healthBar or uf.HealthBar)) or plate
-    m:SetPoint("LEFT", anchor, "RIGHT", 3, 0)
+    -- Left of the bar, growing outward: Classic plates print the mob's level just RIGHT of the health bar,
+    -- so the old right-side anchor drew "3/8" on top of it. Layout: [3/8][icon]|health bar|level
+    m:SetPoint("RIGHT", anchor, "LEFT", -3, 0)
     m.icon = m:CreateTexture(nil, "OVERLAY")
-    m.icon:SetSize(14, 14); m.icon:SetPoint("LEFT")
+    m.icon:SetSize(14, 14); m.icon:SetPoint("RIGHT")
     m.icon:SetTexture("Interface\\GossipFrame\\AvailableQuestIcon")
     m.text = m:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
-    m.text:SetPoint("LEFT", m.icon, "RIGHT", 1, 0)
+    m.text:SetPoint("RIGHT", m.icon, "LEFT", -1, 0)
+    m.text:SetJustifyH("RIGHT")
     plate.GrimoireQ = m
   end
   local o = list[1].objs[1]
