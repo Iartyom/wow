@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07T02:36:38.802Z",
+ "fetched": "2026-12-07T13:40:06.557Z",
  "source": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/dark-bober",
  "character": {
   "avatar": {
@@ -3070,6 +3070,26 @@
     },
     "collected": false,
     "id": 57,
+    "family": {
+     "id": 4,
+     "name": "Critter",
+     "enum": "CRITTER",
+     "slug": "critter"
+    },
+    "level": 1,
+    "favorite": false,
+    "isBattlePet": true
+   },
+   {
+    "name": "Azurky",
+    "icon": {
+     "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/656556.jpg"
+    },
+    "render": {
+     "url": "https://render.worldofwarcraft.com/forever-eu/npcs/zoom/creature-display-148274.jpg"
+    },
+    "collected": false,
+    "id": 5179,
     "family": {
      "id": 4,
      "name": "Critter",
