@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07T13:40:06.557Z",
+ "fetched": "2026-12-09T01:53:49.889Z",
  "source": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/dark-bober",
  "character": {
   "avatar": {
@@ -252,8 +252,8 @@
      }
     },
     "durability": {
-     "value": 70,
-     "display_string": "Durability 70 / 70"
+     "value": 32,
+     "display_string": "Durability 32 / 70"
     }
    },
    "foot": {
@@ -381,8 +381,8 @@
      }
     },
     "durability": {
-     "value": 29,
-     "display_string": "Durability 29 / 30"
+     "value": 12,
+     "display_string": "Durability 12 / 30"
     }
    },
    "hand": {
@@ -499,8 +499,8 @@
      }
     },
     "durability": {
-     "value": 20,
-     "display_string": "Durability 20 / 20"
+     "value": 10,
+     "display_string": "Durability 10 / 20"
     }
    },
    "head": {
@@ -616,8 +616,8 @@
      }
     },
     "durability": {
-     "value": 43,
-     "display_string": "Durability 43 / 45"
+     "value": 25,
+     "display_string": "Durability 25 / 45"
     }
    },
    "leftFinger": {
@@ -845,8 +845,8 @@
      }
     },
     "durability": {
-     "value": 50,
-     "display_string": "Durability 50 / 50"
+     "value": 22,
+     "display_string": "Durability 22 / 50"
     }
    },
    "neck": {
@@ -1192,8 +1192,8 @@
      }
     },
     "durability": {
-     "value": 55,
-     "display_string": "Durability 55 / 55"
+     "value": 30,
+     "display_string": "Durability 30 / 55"
     }
    },
    "rightFinger": {
@@ -1426,8 +1426,8 @@
      }
     },
     "durability": {
-     "value": 47,
-     "display_string": "Durability 47 / 50"
+     "value": 23,
+     "display_string": "Durability 23 / 50"
     }
    },
    "waist": {
@@ -1542,8 +1542,8 @@
      }
     },
     "durability": {
-     "value": 17,
-     "display_string": "Durability 17 / 20"
+     "value": 11,
+     "display_string": "Durability 11 / 20"
     }
    },
    "weapon": {
@@ -1676,8 +1676,8 @@
      }
     },
     "durability": {
-     "value": 65,
-     "display_string": "Durability 65 / 65"
+     "value": 37,
+     "display_string": "Durability 37 / 65"
     }
    },
    "wrist": {
@@ -1788,8 +1788,8 @@
      }
     },
     "durability": {
-     "value": 18,
-     "display_string": "Durability 18 / 20"
+     "value": 8,
+     "display_string": "Durability 8 / 20"
     }
    }
   },
@@ -1801,10 +1801,10 @@
   },
   "isRemix": false,
   "lastUpdatedTimestamp": {
-   "epoch": 1796596316000,
-   "iso8601": "2026-12-06T22:31:56Z"
+   "epoch": 1796763702000,
+   "iso8601": "2026-12-08T21:01:42Z"
   },
-  "level": 33,
+  "level": 34,
   "media": {
    "main-sd-raw": {
     "url": "https://render.worldofwarcraft.com/forever-eu/character/6950/180/11422388-main-sd-raw.png"
@@ -1834,7 +1834,7 @@
        "id": 2937,
        "maxSkillPoints": 150,
        "name": "Alchemy",
-       "skillPoints": 72
+       "skillPoints": 76
       }
      ]
     },
@@ -1921,7 +1921,7 @@
     },
     "id": "affliction",
     "name": "Affliction",
-    "spentPoints": 17,
+    "spentPoints": 18,
     "talents": [
      {
       "cast": "Passive",
@@ -1976,13 +1976,13 @@
      },
      {
       "cast": "Passive",
-      "description": "Increases the critical strike damage bonus of your Corruption, Bane of Agony, Bane of Doom, Drain Soul, Drain Life, Siphon Life, and Wrack spells by 67%.",
+      "description": "Increases the critical strike damage bonus of your Corruption, Bane of Agony, Bane of Doom, Drain Soul, Drain Life, Siphon Life, and Wrack spells by 100%.",
       "icon": {
        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/136227.jpg"
       },
       "id": 135448,
       "name": "Pandemic",
-      "rank": 2
+      "rank": 3
      }
     ]
    },
@@ -2026,7 +2026,7 @@
       "slug": "health",
       "value": {
        "type": "WHOLE",
-       "value": 1254
+       "value": 1286
       }
      },
      {
@@ -2034,7 +2034,7 @@
       "slug": "mana",
       "value": {
        "type": "WHOLE",
-       "value": 1846
+       "value": 1897
       }
      },
      {
@@ -2079,11 +2079,11 @@
       "value": {
        "max": {
         "type": "WHOLE",
-        "value": 32.285713
+        "value": 32.4
        },
        "min": {
         "type": "WHOLE",
-        "value": 18.285715
+        "value": 18.4
        },
        "type": "RANGE"
       }
@@ -2093,7 +2093,7 @@
       "slug": "attack-power",
       "value": {
        "type": "WHOLE",
-       "value": 20
+       "value": 21
       }
      },
      {
@@ -2115,7 +2115,7 @@
        "slug": "health",
        "value": {
         "type": "WHOLE",
-        "value": 1254
+        "value": 1286
        }
       },
       {
@@ -2123,7 +2123,7 @@
        "slug": "mana",
        "value": {
         "type": "WHOLE",
-        "value": 1846
+        "value": 1897
        }
       },
       {
@@ -2169,7 +2169,7 @@
        "details": {
         "base": {
          "type": "WHOLE",
-         "value": 30
+         "value": 31
         },
         "bonus": {
          "type": "WHOLE",
@@ -2177,11 +2177,11 @@
         },
         "effective": {
          "type": "WHOLE",
-         "value": 30
+         "value": 31
         },
         "rating": {
          "type": "WHOLE",
-         "value": 30
+         "value": 31
         },
         "type": "ENHANCED"
        },
@@ -2189,14 +2189,14 @@
        "slug": "strength",
        "value": {
         "type": "WHOLE",
-        "value": 30
+        "value": 31
        }
       },
       {
        "details": {
         "base": {
          "type": "WHOLE",
-         "value": 31
+         "value": 32
         },
         "bonus": {
          "type": "WHOLE",
@@ -2204,11 +2204,11 @@
         },
         "effective": {
          "type": "WHOLE",
-         "value": 37
+         "value": 38
         },
         "rating": {
          "type": "WHOLE",
-         "value": 37
+         "value": 38
         },
         "type": "ENHANCED"
        },
@@ -2216,14 +2216,14 @@
        "slug": "agility",
        "value": {
         "type": "WHOLE",
-        "value": 37
+        "value": 38
        }
       },
       {
        "details": {
         "base": {
          "type": "WHOLE",
-         "value": 59
+         "value": 61
         },
         "bonus": {
          "type": "WHOLE",
@@ -2231,11 +2231,11 @@
         },
         "effective": {
          "type": "WHOLE",
-         "value": 93
+         "value": 95
         },
         "rating": {
          "type": "WHOLE",
-         "value": 93
+         "value": 95
         },
         "type": "ENHANCED"
        },
@@ -2243,7 +2243,7 @@
        "slug": "intellect",
        "value": {
         "type": "WHOLE",
-        "value": 93
+        "value": 95
        }
       },
       {
@@ -2302,7 +2302,7 @@
        "slug": "critical-strike",
        "value": {
         "type": "PERCENTAGE",
-        "value": 0.16070017
+        "value": 0.07820014
        }
       },
       {
@@ -2439,11 +2439,11 @@
        "value": {
         "max": {
          "type": "WHOLE",
-         "value": 32.285713
+         "value": 32.4
         },
         "min": {
          "type": "WHOLE",
-         "value": 18.285715
+         "value": 18.4
         },
         "type": "RANGE"
        }
@@ -2453,7 +2453,7 @@
        "slug": "attack-power",
        "value": {
         "type": "WHOLE",
-        "value": 20
+        "value": 21
        }
       },
       {
@@ -2469,7 +2469,7 @@
        "slug": "attack-dps",
        "value": {
         "type": "DECIMAL",
-        "value": 15.803571
+        "value": 15.875001
        }
       }
      ]
@@ -2506,15 +2506,15 @@
         },
         "bonus": {
          "type": "WHOLE",
-         "value": 329
+         "value": 331
         },
         "effective": {
          "type": "WHOLE",
-         "value": 345
+         "value": 347
         },
         "rating": {
          "type": "WHOLE",
-         "value": 345
+         "value": 347
         },
         "type": "ENHANCED"
        },
@@ -2522,7 +2522,7 @@
        "slug": "armor",
        "value": {
         "type": "WHOLE",
-        "value": 345
+        "value": 347
        }
       },
       {
@@ -2549,7 +2549,7 @@
        "slug": "dodge",
        "value": {
         "type": "PERCENTAGE",
-        "value": 4.3207
+        "value": 4.1981997
        }
       },
       {
@@ -2615,7 +2615,7 @@
      "slug": "health",
      "value": {
       "type": "WHOLE",
-      "value": 1254
+      "value": 1286
      }
     },
     {
@@ -2623,61 +2623,7 @@
      "slug": "mana",
      "value": {
       "type": "WHOLE",
-      "value": 1846
-     }
-    },
-    {
-     "details": {
-      "base": {
-       "type": "WHOLE",
-       "value": 30
-      },
-      "bonus": {
-       "type": "WHOLE",
-       "value": 0
-      },
-      "effective": {
-       "type": "WHOLE",
-       "value": 30
-      },
-      "rating": {
-       "type": "WHOLE",
-       "value": 30
-      },
-      "type": "ENHANCED"
-     },
-     "enum": "STRENGTH",
-     "slug": "strength",
-     "value": {
-      "type": "WHOLE",
-      "value": 30
-     }
-    },
-    {
-     "details": {
-      "base": {
-       "type": "WHOLE",
-       "value": 59
-      },
-      "bonus": {
-       "type": "WHOLE",
-       "value": 34
-      },
-      "effective": {
-       "type": "WHOLE",
-       "value": 93
-      },
-      "rating": {
-       "type": "WHOLE",
-       "value": 93
-      },
-      "type": "ENHANCED"
-     },
-     "enum": "INTELLECT",
-     "slug": "intellect",
-     "value": {
-      "type": "WHOLE",
-      "value": 93
+      "value": 1897
      }
     },
     {
@@ -2688,15 +2634,69 @@
       },
       "bonus": {
        "type": "WHOLE",
+       "value": 0
+      },
+      "effective": {
+       "type": "WHOLE",
+       "value": 31
+      },
+      "rating": {
+       "type": "WHOLE",
+       "value": 31
+      },
+      "type": "ENHANCED"
+     },
+     "enum": "STRENGTH",
+     "slug": "strength",
+     "value": {
+      "type": "WHOLE",
+      "value": 31
+     }
+    },
+    {
+     "details": {
+      "base": {
+       "type": "WHOLE",
+       "value": 61
+      },
+      "bonus": {
+       "type": "WHOLE",
+       "value": 34
+      },
+      "effective": {
+       "type": "WHOLE",
+       "value": 95
+      },
+      "rating": {
+       "type": "WHOLE",
+       "value": 95
+      },
+      "type": "ENHANCED"
+     },
+     "enum": "INTELLECT",
+     "slug": "intellect",
+     "value": {
+      "type": "WHOLE",
+      "value": 95
+     }
+    },
+    {
+     "details": {
+      "base": {
+       "type": "WHOLE",
+       "value": 32
+      },
+      "bonus": {
+       "type": "WHOLE",
        "value": 6
       },
       "effective": {
        "type": "WHOLE",
-       "value": 37
+       "value": 38
       },
       "rating": {
        "type": "WHOLE",
-       "value": 37
+       "value": 38
       },
       "type": "ENHANCED"
      },
@@ -2704,7 +2704,7 @@
      "slug": "agility",
      "value": {
       "type": "WHOLE",
-      "value": 37
+      "value": 38
      }
     },
     {
@@ -2758,14 +2758,14 @@
      "slug": "critical-strike",
      "value": {
       "type": "PERCENTAGE",
-      "value": 0.16070017
+      "value": 0.07820014
      }
     },
     {
      "details": {
       "base": {
        "type": "WHOLE",
-       "value": 69
+       "value": 70
       },
       "bonus": {
        "type": "WHOLE",
@@ -2773,11 +2773,11 @@
       },
       "effective": {
        "type": "WHOLE",
-       "value": 99
+       "value": 100
       },
       "rating": {
        "type": "WHOLE",
-       "value": 99
+       "value": 100
       },
       "type": "ENHANCED"
      },
@@ -2785,7 +2785,7 @@
      "slug": "spirit",
      "value": {
       "type": "WHOLE",
-      "value": 99
+      "value": 100
      }
     }
    ]
@@ -2872,7 +2872,7 @@
        "enum": "FRIENDLY",
        "slug": "friendly"
       },
-      "value": 1870
+      "value": 1951
      },
      {
       "id": "orgrimmar",
@@ -2886,7 +2886,7 @@
        "enum": "FRIENDLY",
        "slug": "friendly"
       },
-      "value": 3176
+      "value": 3257
      },
      {
       "id": "thunder-bluff",
@@ -2900,7 +2900,7 @@
        "enum": "FRIENDLY",
        "slug": "friendly"
       },
-      "value": 1765
+      "value": 1846
      },
      {
       "id": "undercity",
@@ -2914,7 +2914,7 @@
        "enum": "HONORED",
        "slug": "honored"
       },
-      "value": 6838
+      "value": 7163
      }
     ]
    },
