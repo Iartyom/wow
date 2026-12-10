@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-09T01:53:49.889Z",
+ "fetched": "2026-12-10T05:45:15.745Z",
  "source": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/dark-bober",
  "character": {
   "avatar": {
@@ -252,8 +252,8 @@
      }
     },
     "durability": {
-     "value": 32,
-     "display_string": "Durability 32 / 70"
+     "value": 56,
+     "display_string": "Durability 56 / 70"
     }
    },
    "foot": {
@@ -381,8 +381,8 @@
      }
     },
     "durability": {
-     "value": 12,
-     "display_string": "Durability 12 / 30"
+     "value": 22,
+     "display_string": "Durability 22 / 30"
     }
    },
    "hand": {
@@ -499,8 +499,8 @@
      }
     },
     "durability": {
-     "value": 10,
-     "display_string": "Durability 10 / 20"
+     "value": 17,
+     "display_string": "Durability 17 / 20"
     }
    },
    "head": {
@@ -616,8 +616,8 @@
      }
     },
     "durability": {
-     "value": 25,
-     "display_string": "Durability 25 / 45"
+     "value": 36,
+     "display_string": "Durability 36 / 45"
     }
    },
    "leftFinger": {
@@ -845,8 +845,8 @@
      }
     },
     "durability": {
-     "value": 22,
-     "display_string": "Durability 22 / 50"
+     "value": 40,
+     "display_string": "Durability 40 / 50"
     }
    },
    "neck": {
@@ -1192,8 +1192,8 @@
      }
     },
     "durability": {
-     "value": 30,
-     "display_string": "Durability 30 / 55"
+     "value": 45,
+     "display_string": "Durability 45 / 55"
     }
    },
    "rightFinger": {
@@ -1426,8 +1426,8 @@
      }
     },
     "durability": {
-     "value": 23,
-     "display_string": "Durability 23 / 50"
+     "value": 39,
+     "display_string": "Durability 39 / 50"
     }
    },
    "waist": {
@@ -1542,8 +1542,8 @@
      }
     },
     "durability": {
-     "value": 11,
-     "display_string": "Durability 11 / 20"
+     "value": 15,
+     "display_string": "Durability 15 / 20"
     }
    },
    "weapon": {
@@ -1676,8 +1676,8 @@
      }
     },
     "durability": {
-     "value": 37,
-     "display_string": "Durability 37 / 65"
+     "value": 59,
+     "display_string": "Durability 59 / 65"
     }
    },
    "wrist": {
@@ -1788,8 +1788,8 @@
      }
     },
     "durability": {
-     "value": 8,
-     "display_string": "Durability 8 / 20"
+     "value": 15,
+     "display_string": "Durability 15 / 20"
     }
    }
   },
@@ -1801,8 +1801,8 @@
   },
   "isRemix": false,
   "lastUpdatedTimestamp": {
-   "epoch": 1796763702000,
-   "iso8601": "2026-12-08T21:01:42Z"
+   "epoch": 1796851787000,
+   "iso8601": "2026-12-09T21:29:47Z"
   },
   "level": 34,
   "media": {
@@ -1893,7 +1893,7 @@
   "pvp": {
    "honorableKills": {
     "tier": 100,
-    "value": 177
+    "value": 181
    },
    "rank": {
     "value": 0
@@ -2302,7 +2302,7 @@
        "slug": "critical-strike",
        "value": {
         "type": "PERCENTAGE",
-        "value": 0.07820014
+        "value": 0.19820014
        }
       },
       {
@@ -2549,7 +2549,7 @@
        "slug": "dodge",
        "value": {
         "type": "PERCENTAGE",
-        "value": 4.1981997
+        "value": 4.3182
        }
       },
       {
@@ -2758,7 +2758,7 @@
      "slug": "critical-strike",
      "value": {
       "type": "PERCENTAGE",
-      "value": 0.07820014
+      "value": 0.19820014
      }
     },
     {
@@ -2872,7 +2872,7 @@
        "enum": "FRIENDLY",
        "slug": "friendly"
       },
-      "value": 1951
+      "value": 2076
      },
      {
       "id": "orgrimmar",
@@ -2886,7 +2886,7 @@
        "enum": "FRIENDLY",
        "slug": "friendly"
       },
-      "value": 3257
+      "value": 3495
      },
      {
       "id": "thunder-bluff",
@@ -2900,7 +2900,7 @@
        "enum": "FRIENDLY",
        "slug": "friendly"
       },
-      "value": 1846
+      "value": 2121
      },
      {
       "id": "undercity",
@@ -2914,7 +2914,7 @@
        "enum": "HONORED",
        "slug": "honored"
       },
-      "value": 7163
+      "value": 7401
      }
     ]
    },
