@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-10T05:45:15.745Z",
+ "fetched": "2026-12-12T05:55:13.176Z",
  "source": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/dark-bober",
  "character": {
   "avatar": {
@@ -252,17 +252,17 @@
      }
     },
     "durability": {
-     "value": 56,
-     "display_string": "Durability 56 / 70"
+     "value": 61,
+     "display_string": "Durability 61 / 70"
     }
    },
    "foot": {
-    "id": 6482,
+    "id": 15697,
     "item": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/6482?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/15697?namespace=static-forever-eu"
      },
-     "id": 6482
+     "id": 15697
     },
     "slot": {
      "type": "FEET",
@@ -274,22 +274,22 @@
      "type": "UNCOMMON",
      "name": "Uncommon"
     },
-    "name": "Firewalker Boots",
+    "name": "Kodo Rustler Boots",
     "media": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/6482?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/15697?namespace=static-forever-eu"
      },
-     "id": 6482,
+     "id": 15697,
      "content": {
       "_links": {
        "self": {
-        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/6482?namespace=static-forever-eu"
+        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/15697?namespace=static-forever-eu"
        }
       },
       "assets": [
        {
         "key": "icon",
-        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/132539.jpg"
+        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/132543.jpg"
        }
       ]
      }
@@ -317,7 +317,7 @@
      "name": "Binds when picked up"
     },
     "armor": {
-     "value": 26
+     "value": 35
     },
     "stats": [
      {
@@ -325,9 +325,9 @@
        "type": "INTELLECT",
        "name": "Intellect"
       },
-      "value": 1,
+      "value": 8,
       "display": {
-       "display_string": "+1 Intellect",
+       "display_string": "+8 Intellect",
        "color": {
         "r": 255,
         "g": 255,
@@ -338,20 +338,19 @@
      },
      {
       "type": {
-       "type": "SPELL_POWER",
-       "name": "Spell Power"
+       "type": "STAMINA",
+       "name": "Stamina"
       },
-      "value": 2,
+      "value": 3,
       "display": {
-       "display_string": "+2 Spell Power",
+       "display_string": "+3 Stamina",
        "color": {
-        "r": 0,
+        "r": 255,
         "g": 255,
-        "b": 0,
+        "b": 255,
         "a": 1
        }
-      },
-      "is_equip_bonus": true
+      }
      },
      {
       "type": {
@@ -372,17 +371,17 @@
      }
     ],
     "sell_price": {
-     "value": 728,
+     "value": 2825,
      "display_strings": {
       "header": "Sell Price:",
       "gold": "0",
-      "silver": "7",
-      "copper": "28"
+      "silver": "28",
+      "copper": "25"
      }
     },
     "durability": {
-     "value": 22,
-     "display_string": "Durability 22 / 30"
+     "value": 30,
+     "display_string": "Durability 30 / 35"
     }
    },
    "hand": {
@@ -499,8 +498,8 @@
      }
     },
     "durability": {
-     "value": 17,
-     "display_string": "Durability 17 / 20"
+     "value": 16,
+     "display_string": "Durability 16 / 20"
     }
    },
    "head": {
@@ -616,8 +615,8 @@
      }
     },
     "durability": {
-     "value": 36,
-     "display_string": "Durability 36 / 45"
+     "value": 42,
+     "display_string": "Durability 42 / 45"
     }
    },
    "leftFinger": {
@@ -845,17 +844,17 @@
      }
     },
     "durability": {
-     "value": 40,
-     "display_string": "Durability 40 / 50"
+     "value": 42,
+     "display_string": "Durability 42 / 50"
     }
    },
    "neck": {
-    "id": 281265,
+    "id": 15690,
     "item": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/281265?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/15690?namespace=static-forever-eu"
      },
-     "id": 281265
+     "id": 15690
     },
     "slot": {
      "type": "NECK",
@@ -867,22 +866,22 @@
      "type": "UNCOMMON",
      "name": "Uncommon"
     },
-    "name": "Roadwatcher's Confidence",
+    "name": "Kodobone Necklace",
     "media": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/281265?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/15690?namespace=static-forever-eu"
      },
-     "id": 281265,
+     "id": 15690,
      "content": {
       "_links": {
        "self": {
-        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/281265?namespace=static-forever-eu"
+        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/15690?namespace=static-forever-eu"
        }
       },
       "assets": [
        {
         "key": "icon",
-        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/133288.jpg"
+        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/133296.jpg"
        }
       ]
      }
@@ -912,12 +911,28 @@
     "stats": [
      {
       "type": {
+       "type": "STAMINA",
+       "name": "Stamina"
+      },
+      "value": 7,
+      "display": {
+       "display_string": "+7 Stamina",
+       "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 1
+       }
+      }
+     },
+     {
+      "type": {
        "type": "SPIRIT",
        "name": "Spirit"
       },
-      "value": 3,
+      "value": 4,
       "display": {
-       "display_string": "+3 Spirit",
+       "display_string": "+4 Spirit",
        "color": {
         "r": 0,
         "g": 255,
@@ -929,12 +944,12 @@
      }
     ],
     "sell_price": {
-     "value": 565,
+     "value": 4912,
      "display_strings": {
       "header": "Sell Price:",
       "gold": "0",
-      "silver": "5",
-      "copper": "65"
+      "silver": "49",
+      "copper": "12"
      }
     },
     "is_subclass_hidden": true
@@ -1086,12 +1101,12 @@
     "is_subclass_hidden": true
    },
    "ranged": {
-    "id": 279847,
+    "id": 16789,
     "item": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/279847?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/16789?namespace=static-forever-eu"
      },
-     "id": 279847
+     "id": 16789
     },
     "slot": {
      "type": "RANGED",
@@ -1103,22 +1118,22 @@
      "type": "UNCOMMON",
      "name": "Uncommon"
     },
-    "name": "Unstable Power Core",
+    "name": "Captain Rackmore's Tiller",
     "media": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/279847?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/16789?namespace=static-forever-eu"
      },
-     "id": 279847,
+     "id": 16789,
      "content": {
       "_links": {
        "self": {
-        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/279847?namespace=static-forever-eu"
+        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/16789?namespace=static-forever-eu"
        }
       },
       "assets": [
        {
         "key": "icon",
-        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/135143.jpg"
+        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/135145.jpg"
        }
       ]
      }
@@ -1147,53 +1162,88 @@
     },
     "weapon": {
      "damage": {
-      "min_value": 35,
-      "max_value": 66,
-      "display_string": "35 - 66 Arcane Damage",
+      "min_value": 31,
+      "max_value": 58,
+      "display_string": "31 - 58 Frost Damage",
       "damage_class": {
-       "type": "ARCANE",
-       "name": "Arcane"
+       "type": "FROST",
+       "name": "Frost"
       }
      },
      "attack_speed": {
-      "value": 1700,
-      "display_string": "Speed 1.70"
+      "value": 1500,
+      "display_string": "Speed 1.50"
      },
      "dps": {
-      "value": 29.705881,
+      "value": 29.666664,
       "display_string": "(29.7 damage per second)"
      }
     },
     "stats": [
      {
       "type": {
-       "type": "STAMINA",
-       "name": "Stamina"
+       "type": "SPELL_DAMAGE_DONE",
+       "name": "Spell Damage"
       },
-      "value": 4,
+      "value": 2,
       "display": {
-       "display_string": "+4 Stamina",
+       "display_string": "+2 Spell Damage",
        "color": {
-        "r": 255,
+        "r": 0,
         "g": 255,
-        "b": 255,
+        "b": 0,
         "a": 1
        }
-      }
+      },
+      "is_equip_bonus": true
+     },
+     {
+      "type": {
+       "type": "SPELL_HEALING_DONE",
+       "name": "Spell Healing"
+      },
+      "value": 6,
+      "display": {
+       "display_string": "+6 Spell Healing",
+       "color": {
+        "r": 0,
+        "g": 255,
+        "b": 0,
+        "a": 1
+       }
+      },
+      "is_equip_bonus": true
+     },
+     {
+      "type": {
+       "type": "SPIRIT",
+       "name": "Spirit"
+      },
+      "value": 3,
+      "display": {
+       "display_string": "+3 Spirit",
+       "color": {
+        "r": 0,
+        "g": 255,
+        "b": 0,
+        "a": 1
+       }
+      },
+      "is_equip_bonus": true
      }
     ],
     "sell_price": {
-     "value": 5725,
+     "value": 5992,
      "display_strings": {
       "header": "Sell Price:",
       "gold": "0",
-      "silver": "57",
-      "copper": "25"
+      "silver": "59",
+      "copper": "92"
      }
     },
     "durability": {
-     "value": 45,
-     "display_string": "Durability 45 / 55"
+     "value": 55,
+     "display_string": "Durability 55 / 55"
     }
    },
    "rightFinger": {
@@ -1426,43 +1476,44 @@
      }
     },
     "durability": {
-     "value": 39,
-     "display_string": "Durability 39 / 50"
+     "value": 47,
+     "display_string": "Durability 47 / 50"
     }
    },
    "waist": {
-    "id": 2911,
+    "id": 6780,
     "item": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/2911?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/6780?namespace=static-forever-eu"
      },
-     "id": 2911
+     "id": 6780
     },
     "slot": {
      "type": "WAIST",
      "name": "Waist"
     },
     "quantity": 1,
+    "context": 11,
     "quality": {
-     "type": "RARE",
-     "name": "Rare"
+     "type": "UNCOMMON",
+     "name": "Uncommon"
     },
-    "name": "Keller's Girdle",
+    "name": "Lilac Sash",
     "media": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/2911?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/6780?namespace=static-forever-eu"
      },
-     "id": 2911,
+     "id": 6780,
      "content": {
       "_links": {
        "self": {
-        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/2911?namespace=static-forever-eu"
+        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/6780?namespace=static-forever-eu"
        }
       },
       "assets": [
        {
         "key": "icon",
-        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/132493.jpg"
+        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/132513.jpg"
        }
       ]
      }
@@ -1486,11 +1537,11 @@
      "name": "Waist"
     },
     "binding": {
-     "type": "ON_EQUIP",
-     "name": "Binds when equipped"
+     "type": "ON_ACQUIRE",
+     "name": "Binds when picked up"
     },
     "armor": {
-     "value": 23
+     "value": 27
     },
     "stats": [
      {
@@ -1498,9 +1549,9 @@
        "type": "INTELLECT",
        "name": "Intellect"
       },
-      "value": 8,
+      "value": 9,
       "display": {
-       "display_string": "+8 Intellect",
+       "display_string": "+9 Intellect",
        "color": {
         "r": 255,
         "g": 255,
@@ -1511,39 +1562,34 @@
      },
      {
       "type": {
-       "type": "STAMINA",
-       "name": "Stamina"
+       "type": "SPIRIT",
+       "name": "Spirit"
       },
       "value": 3,
       "display": {
-       "display_string": "+3 Stamina",
+       "display_string": "+3 Spirit",
        "color": {
-        "r": 255,
+        "r": 0,
         "g": 255,
-        "b": 255,
+        "b": 0,
         "a": 1
        }
-      }
+      },
+      "is_equip_bonus": true
      }
     ],
     "sell_price": {
-     "value": 524,
+     "value": 1560,
      "display_strings": {
       "header": "Sell Price:",
       "gold": "0",
-      "silver": "5",
-      "copper": "24"
-     }
-    },
-    "requirements": {
-     "level": {
-      "value": 18,
-      "display_string": "Requires Level 18"
+      "silver": "15",
+      "copper": "60"
      }
     },
     "durability": {
-     "value": 15,
-     "display_string": "Durability 15 / 20"
+     "value": 24,
+     "display_string": "Durability 24 / 25"
     }
    },
    "weapon": {
@@ -1676,44 +1722,47 @@
      }
     },
     "durability": {
-     "value": 59,
-     "display_string": "Durability 59 / 65"
+     "value": 65,
+     "display_string": "Durability 65 / 65"
     }
    },
    "wrist": {
-    "id": 251486,
+    "id": 14226,
     "item": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/251486?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/14226?namespace=static-forever-eu"
      },
-     "id": 251486
+     "id": 14226
     },
     "slot": {
      "type": "WRIST",
      "name": "Wrist"
     },
     "quantity": 1,
-    "context": 11,
+    "context": 0,
+    "bonus_list": [
+     12746
+    ],
     "quality": {
      "type": "UNCOMMON",
      "name": "Uncommon"
     },
-    "name": "Tabitha's Cuffs",
+    "name": "Embersilk Bracelets of the Elder",
     "media": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/251486?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/14226?namespace=static-forever-eu"
      },
-     "id": 251486,
+     "id": 14226,
      "content": {
       "_links": {
        "self": {
-        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/251486?namespace=static-forever-eu"
+        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/14226?namespace=static-forever-eu"
        }
       },
       "assets": [
        {
         "key": "icon",
-        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/132609.jpg"
+        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/132608.jpg"
        }
       ]
      }
@@ -1737,21 +1786,21 @@
      "name": "Wrist"
     },
     "binding": {
-     "type": "ON_ACQUIRE",
-     "name": "Binds when picked up"
+     "type": "ON_EQUIP",
+     "name": "Binds when equipped"
     },
     "armor": {
-     "value": 17
+     "value": 21
     },
     "stats": [
      {
       "type": {
-       "type": "STAMINA",
-       "name": "Stamina"
+       "type": "INTELLECT",
+       "name": "Intellect"
       },
-      "value": 4,
+      "value": 6,
       "display": {
-       "display_string": "+4 Stamina",
+       "display_string": "+6 Intellect",
        "color": {
         "r": 255,
         "g": 255,
@@ -1776,20 +1825,43 @@
        }
       },
       "is_equip_bonus": true
+     },
+     {
+      "type": {
+       "type": "SPIRIT",
+       "name": "Spirit"
+      },
+      "value": 3,
+      "display": {
+       "display_string": "+3 Spirit",
+       "color": {
+        "r": 0,
+        "g": 255,
+        "b": 0,
+        "a": 1
+       }
+      },
+      "is_equip_bonus": true
      }
     ],
     "sell_price": {
-     "value": 458,
+     "value": 1731,
      "display_strings": {
       "header": "Sell Price:",
       "gold": "0",
-      "silver": "4",
-      "copper": "58"
+      "silver": "17",
+      "copper": "31"
+     }
+    },
+    "requirements": {
+     "level": {
+      "value": 32,
+      "display_string": "Requires Level 32"
      }
     },
     "durability": {
-     "value": 15,
-     "display_string": "Durability 15 / 20"
+     "value": 25,
+     "display_string": "Durability 25 / 25"
     }
    }
   },
@@ -1801,10 +1873,10 @@
   },
   "isRemix": false,
   "lastUpdatedTimestamp": {
-   "epoch": 1796851787000,
-   "iso8601": "2026-12-09T21:29:47Z"
+   "epoch": 1796995870000,
+   "iso8601": "2026-12-11T13:31:10Z"
   },
-  "level": 34,
+  "level": 35,
   "media": {
    "main-sd-raw": {
     "url": "https://render.worldofwarcraft.com/forever-eu/character/6950/180/11422388-main-sd-raw.png"
@@ -1893,7 +1965,7 @@
   "pvp": {
    "honorableKills": {
     "tier": 100,
-    "value": 181
+    "value": 182
    },
    "rank": {
     "value": 0
@@ -1921,7 +1993,7 @@
     },
     "id": "affliction",
     "name": "Affliction",
-    "spentPoints": 18,
+    "spentPoints": 19,
     "talents": [
      {
       "cast": "Passive",
@@ -1983,6 +2055,16 @@
       "id": 135448,
       "name": "Pandemic",
       "rank": 3
+     },
+     {
+      "cast": "Passive",
+      "description": "Increases the critical effect chance of your Shadow spells by 1%.",
+      "icon": {
+       "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/136158.jpg"
+      },
+      "id": 142628,
+      "name": "Malevolence",
+      "rank": 1
      }
     ]
    },
@@ -2026,7 +2108,7 @@
       "slug": "health",
       "value": {
        "type": "WHOLE",
-       "value": 1286
+       "value": 1309
       }
      },
      {
@@ -2034,7 +2116,7 @@
       "slug": "mana",
       "value": {
        "type": "WHOLE",
-       "value": 1897
+       "value": 2158
       }
      },
      {
@@ -2115,7 +2197,7 @@
        "slug": "health",
        "value": {
         "type": "WHOLE",
-        "value": 1286
+        "value": 1309
        }
       },
       {
@@ -2123,7 +2205,7 @@
        "slug": "mana",
        "value": {
         "type": "WHOLE",
-        "value": 1897
+        "value": 2158
        }
       },
       {
@@ -2223,19 +2305,19 @@
        "details": {
         "base": {
          "type": "WHOLE",
-         "value": 61
+         "value": 62
         },
         "bonus": {
          "type": "WHOLE",
-         "value": 34
+         "value": 48
         },
         "effective": {
          "type": "WHOLE",
-         "value": 95
+         "value": 110
         },
         "rating": {
          "type": "WHOLE",
-         "value": 95
+         "value": 110
         },
         "type": "ENHANCED"
        },
@@ -2243,18 +2325,18 @@
        "slug": "intellect",
        "value": {
         "type": "WHOLE",
-        "value": 95
+        "value": 110
        }
       },
       {
        "details": {
         "base": {
          "type": "WHOLE",
-         "value": 42
+         "value": 43
         },
         "bonus": {
          "type": "WHOLE",
-         "value": 31
+         "value": 30
         },
         "effective": {
          "type": "WHOLE",
@@ -2302,7 +2384,7 @@
        "slug": "critical-strike",
        "value": {
         "type": "PERCENTAGE",
-        "value": 0.19820014
+        "value": 0.0022001187
        }
       },
       {
@@ -2490,7 +2572,7 @@
        "slug": "mana-regen",
        "value": {
         "type": "DECIMAL",
-        "value": 93
+        "value": 101
        }
       }
      ]
@@ -2506,15 +2588,15 @@
         },
         "bonus": {
          "type": "WHOLE",
-         "value": 331
+         "value": 348
         },
         "effective": {
          "type": "WHOLE",
-         "value": 347
+         "value": 364
         },
         "rating": {
          "type": "WHOLE",
-         "value": 347
+         "value": 364
         },
         "type": "ENHANCED"
        },
@@ -2522,7 +2604,7 @@
        "slug": "armor",
        "value": {
         "type": "WHOLE",
-        "value": 347
+        "value": 364
        }
       },
       {
@@ -2549,7 +2631,7 @@
        "slug": "dodge",
        "value": {
         "type": "PERCENTAGE",
-        "value": 4.3182
+        "value": 4.1622
        }
       },
       {
@@ -2615,7 +2697,7 @@
      "slug": "health",
      "value": {
       "type": "WHOLE",
-      "value": 1286
+      "value": 1309
      }
     },
     {
@@ -2623,7 +2705,7 @@
      "slug": "mana",
      "value": {
       "type": "WHOLE",
-      "value": 1897
+      "value": 2158
      }
     },
     {
@@ -2657,19 +2739,19 @@
      "details": {
       "base": {
        "type": "WHOLE",
-       "value": 61
+       "value": 62
       },
       "bonus": {
        "type": "WHOLE",
-       "value": 34
+       "value": 48
       },
       "effective": {
        "type": "WHOLE",
-       "value": 95
+       "value": 110
       },
       "rating": {
        "type": "WHOLE",
-       "value": 95
+       "value": 110
       },
       "type": "ENHANCED"
      },
@@ -2677,7 +2759,7 @@
      "slug": "intellect",
      "value": {
       "type": "WHOLE",
-      "value": 95
+      "value": 110
      }
     },
     {
@@ -2711,11 +2793,11 @@
      "details": {
       "base": {
        "type": "WHOLE",
-       "value": 42
+       "value": 43
       },
       "bonus": {
        "type": "WHOLE",
-       "value": 31
+       "value": 30
       },
       "effective": {
        "type": "WHOLE",
@@ -2758,26 +2840,26 @@
      "slug": "critical-strike",
      "value": {
       "type": "PERCENTAGE",
-      "value": 0.19820014
+      "value": 0.0022001187
      }
     },
     {
      "details": {
       "base": {
        "type": "WHOLE",
-       "value": 70
+       "value": 72
       },
       "bonus": {
        "type": "WHOLE",
-       "value": 30
+       "value": 40
       },
       "effective": {
        "type": "WHOLE",
-       "value": 100
+       "value": 112
       },
       "rating": {
        "type": "WHOLE",
-       "value": 100
+       "value": 112
       },
       "type": "ENHANCED"
      },
@@ -2785,7 +2867,7 @@
      "slug": "spirit",
      "value": {
       "type": "WHOLE",
-      "value": 100
+      "value": 112
      }
     }
    ]
@@ -2872,7 +2954,7 @@
        "enum": "FRIENDLY",
        "slug": "friendly"
       },
-      "value": 2076
+      "value": 2338
      },
      {
       "id": "orgrimmar",
@@ -2886,7 +2968,7 @@
        "enum": "FRIENDLY",
        "slug": "friendly"
       },
-      "value": 3495
+      "value": 3720
      },
      {
       "id": "thunder-bluff",
@@ -2900,7 +2982,7 @@
        "enum": "FRIENDLY",
        "slug": "friendly"
       },
-      "value": 2121
+      "value": 2308
      },
      {
       "id": "undercity",
@@ -2914,7 +2996,7 @@
        "enum": "HONORED",
        "slug": "honored"
       },
-      "value": 7401
+      "value": 7513
      }
     ]
    },
@@ -2935,7 +3017,7 @@
        "enum": "NEUTRAL",
        "slug": "neutral"
       },
-      "value": 750
+      "value": 825
      },
      {
       "id": "everlook",
@@ -2949,7 +3031,7 @@
        "enum": "NEUTRAL",
        "slug": "neutral"
       },
-      "value": 750
+      "value": 825
      },
      {
       "id": "gadgetzan",
@@ -2963,7 +3045,7 @@
        "enum": "NEUTRAL",
        "slug": "neutral"
       },
-      "value": 750
+      "value": 825
      },
      {
       "id": "powderfuse",
@@ -2977,7 +3059,7 @@
        "enum": "NEUTRAL",
        "slug": "neutral"
       },
-      "value": 750
+      "value": 825
      },
      {
       "id": "ratchet",
@@ -2991,7 +3073,7 @@
        "enum": "NEUTRAL",
        "slug": "neutral"
       },
-      "value": 1000
+      "value": 1150
      }
     ]
    }
