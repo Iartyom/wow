@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-12T05:55:13.176Z",
+ "fetched": "2026-12-15T14:01:52.269Z",
  "source": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/dark-bober",
  "character": {
   "avatar": {
@@ -3312,6 +3312,26 @@
     },
     "collected": false,
     "id": 40,
+    "family": {
+     "id": 4,
+     "name": "Critter",
+     "enum": "CRITTER",
+     "slug": "critter"
+    },
+    "level": 1,
+    "favorite": false,
+    "isBattlePet": true
+   },
+   {
+    "name": "Bronze Whelpling",
+    "icon": {
+     "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/134156.jpg"
+    },
+    "render": {
+     "url": "https://render.worldofwarcraft.com/forever-eu/npcs/zoom/creature-display-6292.jpg"
+    },
+    "collected": false,
+    "id": 1563,
     "family": {
      "id": 4,
      "name": "Critter",
