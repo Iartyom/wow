@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-16T06:59:38.440Z",
+ "fetched": "2026-12-19T00:36:28.921Z",
  "source": "https://worldofwarcraft.blizzard.com/en-gb/forever/eu/armory/character/dark-bober",
  "character": {
   "avatar": {
@@ -503,38 +503,42 @@
     }
    },
    "head": {
-    "id": 7050,
+    "id": 7432,
     "item": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/7050?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/7432?namespace=static-forever-eu"
      },
-     "id": 7050
+     "id": 7432
     },
     "slot": {
      "type": "HEAD",
      "name": "Head"
     },
     "quantity": 1,
+    "context": 1,
+    "bonus_list": [
+     12746
+    ],
     "quality": {
      "type": "UNCOMMON",
      "name": "Uncommon"
     },
-    "name": "Silk Headband",
+    "name": "Twilight Cowl of the Elder",
     "media": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/7050?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/7432?namespace=static-forever-eu"
      },
-     "id": 7050,
+     "id": 7432,
      "content": {
       "_links": {
        "self": {
-        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/7050?namespace=static-forever-eu"
+        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/7432?namespace=static-forever-eu"
        }
       },
       "assets": [
        {
         "key": "icon",
-        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/133693.jpg"
+        "value": "https://render.worldofwarcraft.com/forever-eu/icons/56/133131.jpg"
        }
       ]
      }
@@ -562,17 +566,17 @@
      "name": "Binds when equipped"
     },
     "armor": {
-     "value": 36
+     "value": 41
     },
     "stats": [
      {
       "type": {
-       "type": "STAMINA",
-       "name": "Stamina"
+       "type": "INTELLECT",
+       "name": "Intellect"
       },
-      "value": 8,
+      "value": 11,
       "display": {
-       "display_string": "+8 Stamina",
+       "display_string": "+11 Intellect",
        "color": {
         "r": 255,
         "g": 255,
@@ -586,9 +590,26 @@
        "type": "SPELL_POWER",
        "name": "Spell Power"
       },
-      "value": 9,
+      "value": 6,
       "display": {
-       "display_string": "+9 Spell Power",
+       "display_string": "+6 Spell Power",
+       "color": {
+        "r": 0,
+        "g": 255,
+        "b": 0,
+        "a": 1
+       }
+      },
+      "is_equip_bonus": true
+     },
+     {
+      "type": {
+       "type": "SPIRIT",
+       "name": "Spirit"
+      },
+      "value": 6,
+      "display": {
+       "display_string": "+6 Spirit",
        "color": {
         "r": 0,
         "g": 255,
@@ -600,18 +621,18 @@
      }
     ],
     "sell_price": {
-     "value": 999,
+     "value": 2717,
      "display_strings": {
       "header": "Sell Price:",
       "gold": "0",
-      "silver": "9",
-      "copper": "99"
+      "silver": "27",
+      "copper": "17"
      }
     },
     "requirements": {
      "level": {
-      "value": 27,
-      "display_string": "Requires Level 27"
+      "value": 33,
+      "display_string": "Requires Level 33"
      }
     },
     "durability": {
@@ -745,36 +766,32 @@
     "is_subclass_hidden": true
    },
    "leg": {
-    "id": 6568,
+    "id": 2277,
     "item": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/6568?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/item/2277?namespace=static-forever-eu"
      },
-     "id": 6568
+     "id": 2277
     },
     "slot": {
      "type": "LEGS",
      "name": "Legs"
     },
     "quantity": 1,
-    "context": 0,
-    "bonus_list": [
-     12729
-    ],
     "quality": {
-     "type": "UNCOMMON",
-     "name": "Uncommon"
+     "type": "RARE",
+     "name": "Rare"
     },
-    "name": "Shimmering Trousers of Intellect",
+    "name": "Necromancer Leggings",
     "media": {
      "key": {
-      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/6568?namespace=static-forever-eu"
+      "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/2277?namespace=static-forever-eu"
      },
-     "id": 6568,
+     "id": 2277,
      "content": {
       "_links": {
        "self": {
-        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/6568?namespace=static-forever-eu"
+        "href": "https://partner-eu.api.blizzard.net/GameDataService/v1/wow/media/item/2277?namespace=static-forever-eu"
        }
       },
       "assets": [
@@ -808,7 +825,7 @@
      "name": "Binds when equipped"
     },
     "armor": {
-     "value": 33
+     "value": 45
     },
     "stats": [
      {
@@ -816,9 +833,9 @@
        "type": "INTELLECT",
        "name": "Intellect"
       },
-      "value": 8,
+      "value": 11,
       "display": {
-       "display_string": "+8 Intellect",
+       "display_string": "+11 Intellect",
        "color": {
         "r": 255,
         "g": 255,
@@ -826,26 +843,59 @@
         "a": 1
        }
       }
+     },
+     {
+      "type": {
+       "type": "STAMINA",
+       "name": "Stamina"
+      },
+      "value": 12,
+      "display": {
+       "display_string": "+12 Stamina",
+       "color": {
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "a": 1
+       }
+      }
+     },
+     {
+      "type": {
+       "type": "BONUS_STAT_SHADOW_DAMAGE_DONE",
+       "name": "Shadow Damage"
+      },
+      "value": 10,
+      "display": {
+       "display_string": "+10 Shadow Damage",
+       "color": {
+        "r": 0,
+        "g": 255,
+        "b": 0,
+        "a": 1
+       }
+      },
+      "is_equip_bonus": true
      }
     ],
     "sell_price": {
-     "value": 920,
+     "value": 3620,
      "display_strings": {
       "header": "Sell Price:",
       "gold": "0",
-      "silver": "9",
+      "silver": "36",
       "copper": "20"
      }
     },
     "requirements": {
      "level": {
-      "value": 19,
-      "display_string": "Requires Level 19"
+      "value": 30,
+      "display_string": "Requires Level 30"
      }
     },
     "durability": {
-     "value": 50,
-     "display_string": "Durability 50 / 50"
+     "value": 65,
+     "display_string": "Durability 65 / 65"
     }
    },
    "neck": {
@@ -1873,10 +1923,10 @@
   },
   "isRemix": false,
   "lastUpdatedTimestamp": {
-   "epoch": 1797371471000,
-   "iso8601": "2026-12-15T21:51:11Z"
+   "epoch": 1797632521000,
+   "iso8601": "2026-12-18T22:22:01Z"
   },
-  "level": 36,
+  "level": 37,
   "media": {
    "main-sd-raw": {
     "url": "https://render.worldofwarcraft.com/forever-eu/character/6950/180/11422388-main-sd-raw.png"
@@ -1965,7 +2015,7 @@
   "pvp": {
    "honorableKills": {
     "tier": 100,
-    "value": 183
+    "value": 191
    },
    "rank": {
     "value": 0
@@ -1993,7 +2043,7 @@
     },
     "id": "affliction",
     "name": "Affliction",
-    "spentPoints": 20,
+    "spentPoints": 21,
     "talents": [
      {
       "cast": "Passive",
@@ -2058,13 +2108,13 @@
      },
      {
       "cast": "Passive",
-      "description": "Increases the critical effect chance of your Shadow spells by 2%.",
+      "description": "Increases the critical effect chance of your Shadow spells by 3%.",
       "icon": {
        "url": "https://render.worldofwarcraft.com/forever-eu/icons/56/136158.jpg"
       },
       "id": 142628,
       "name": "Malevolence",
-      "rank": 2
+      "rank": 3
      }
     ]
    },
@@ -2108,7 +2158,7 @@
       "slug": "health",
       "value": {
        "type": "WHOLE",
-       "value": 1348
+       "value": 1448
       }
      },
      {
@@ -2116,7 +2166,7 @@
       "slug": "mana",
       "value": {
        "type": "WHOLE",
-       "value": 2209
+       "value": 2470
       }
      },
      {
@@ -2197,7 +2247,7 @@
        "slug": "health",
        "value": {
         "type": "WHOLE",
-        "value": 1348
+        "value": 1448
        }
       },
       {
@@ -2205,7 +2255,7 @@
        "slug": "mana",
        "value": {
         "type": "WHOLE",
-        "value": 2209
+        "value": 2470
        }
       },
       {
@@ -2278,7 +2328,7 @@
        "details": {
         "base": {
          "type": "WHOLE",
-         "value": 33
+         "value": 34
         },
         "bonus": {
          "type": "WHOLE",
@@ -2286,11 +2336,11 @@
         },
         "effective": {
          "type": "WHOLE",
-         "value": 39
+         "value": 40
         },
         "rating": {
          "type": "WHOLE",
-         "value": 39
+         "value": 40
         },
         "type": "ENHANCED"
        },
@@ -2298,26 +2348,26 @@
        "slug": "agility",
        "value": {
         "type": "WHOLE",
-        "value": 39
+        "value": 40
        }
       },
       {
        "details": {
         "base": {
          "type": "WHOLE",
-         "value": 64
+         "value": 66
         },
         "bonus": {
          "type": "WHOLE",
-         "value": 48
+         "value": 62
         },
         "effective": {
          "type": "WHOLE",
-         "value": 112
+         "value": 128
         },
         "rating": {
          "type": "WHOLE",
-         "value": 112
+         "value": 128
         },
         "type": "ENHANCED"
        },
@@ -2325,26 +2375,26 @@
        "slug": "intellect",
        "value": {
         "type": "WHOLE",
-        "value": 112
+        "value": 128
        }
       },
       {
        "details": {
         "base": {
          "type": "WHOLE",
-         "value": 44
+         "value": 45
         },
         "bonus": {
          "type": "WHOLE",
-         "value": 30
+         "value": 34
         },
         "effective": {
          "type": "WHOLE",
-         "value": 74
+         "value": 79
         },
         "rating": {
          "type": "WHOLE",
-         "value": 74
+         "value": 79
         },
         "type": "ENHANCED"
        },
@@ -2352,7 +2402,7 @@
        "slug": "stamina",
        "value": {
         "type": "WHOLE",
-        "value": 74
+        "value": 79
        }
       }
      ]
@@ -2564,7 +2614,7 @@
        "slug": "spell-power",
        "value": {
         "type": "WHOLE",
-        "value": 78
+        "value": 75
        }
       },
       {
@@ -2572,7 +2622,7 @@
        "slug": "mana-regen",
        "value": {
         "type": "DECIMAL",
-        "value": 102
+        "value": 106
        }
       }
      ]
@@ -2588,15 +2638,15 @@
         },
         "bonus": {
          "type": "WHOLE",
-         "value": 350
+         "value": 369
         },
         "effective": {
          "type": "WHOLE",
-         "value": 366
+         "value": 385
         },
         "rating": {
          "type": "WHOLE",
-         "value": 366
+         "value": 385
         },
         "type": "ENHANCED"
        },
@@ -2604,7 +2654,7 @@
        "slug": "armor",
        "value": {
         "type": "WHOLE",
-        "value": 366
+        "value": 385
        }
       },
       {
@@ -2631,7 +2681,7 @@
        "slug": "dodge",
        "value": {
         "type": "PERCENTAGE",
-        "value": 4.085
+        "value": 4.128
        }
       },
       {
@@ -2697,7 +2747,7 @@
      "slug": "health",
      "value": {
       "type": "WHOLE",
-      "value": 1348
+      "value": 1448
      }
     },
     {
@@ -2705,7 +2755,7 @@
      "slug": "mana",
      "value": {
       "type": "WHOLE",
-      "value": 2209
+      "value": 2470
      }
     },
     {
@@ -2739,19 +2789,19 @@
      "details": {
       "base": {
        "type": "WHOLE",
-       "value": 64
+       "value": 66
       },
       "bonus": {
        "type": "WHOLE",
-       "value": 48
+       "value": 62
       },
       "effective": {
        "type": "WHOLE",
-       "value": 112
+       "value": 128
       },
       "rating": {
        "type": "WHOLE",
-       "value": 112
+       "value": 128
       },
       "type": "ENHANCED"
      },
@@ -2759,14 +2809,14 @@
      "slug": "intellect",
      "value": {
       "type": "WHOLE",
-      "value": 112
+      "value": 128
      }
     },
     {
      "details": {
       "base": {
        "type": "WHOLE",
-       "value": 33
+       "value": 34
       },
       "bonus": {
        "type": "WHOLE",
@@ -2774,11 +2824,11 @@
       },
       "effective": {
        "type": "WHOLE",
-       "value": 39
+       "value": 40
       },
       "rating": {
        "type": "WHOLE",
-       "value": 39
+       "value": 40
       },
       "type": "ENHANCED"
      },
@@ -2786,26 +2836,26 @@
      "slug": "agility",
      "value": {
       "type": "WHOLE",
-      "value": 39
+      "value": 40
      }
     },
     {
      "details": {
       "base": {
        "type": "WHOLE",
-       "value": 44
+       "value": 45
       },
       "bonus": {
        "type": "WHOLE",
-       "value": 30
+       "value": 34
       },
       "effective": {
        "type": "WHOLE",
-       "value": 74
+       "value": 79
       },
       "rating": {
        "type": "WHOLE",
-       "value": 74
+       "value": 79
       },
       "type": "ENHANCED"
      },
@@ -2813,7 +2863,7 @@
      "slug": "stamina",
      "value": {
       "type": "WHOLE",
-      "value": 74
+      "value": 79
      }
     },
     {
@@ -2847,19 +2897,19 @@
      "details": {
       "base": {
        "type": "WHOLE",
-       "value": 74
+       "value": 75
       },
       "bonus": {
        "type": "WHOLE",
-       "value": 40
+       "value": 46
       },
       "effective": {
        "type": "WHOLE",
-       "value": 114
+       "value": 121
       },
       "rating": {
        "type": "WHOLE",
-       "value": 114
+       "value": 121
       },
       "type": "ENHANCED"
      },
@@ -2867,7 +2917,7 @@
      "slug": "spirit",
      "value": {
       "type": "WHOLE",
-      "value": 114
+      "value": 121
      }
     }
    ]
@@ -2954,7 +3004,7 @@
        "enum": "FRIENDLY",
        "slug": "friendly"
       },
-      "value": 2582
+      "value": 2982
      },
      {
       "id": "orgrimmar",
@@ -2968,7 +3018,7 @@
        "enum": "FRIENDLY",
        "slug": "friendly"
       },
-      "value": 4057
+      "value": 4157
      },
      {
       "id": "thunder-bluff",
@@ -2982,7 +3032,7 @@
        "enum": "FRIENDLY",
        "slug": "friendly"
       },
-      "value": 2665
+      "value": 2765
      },
      {
       "id": "undercity",
@@ -2996,7 +3046,7 @@
        "enum": "HONORED",
        "slug": "honored"
       },
-      "value": 7832
+      "value": 7932
      }
     ]
    },
